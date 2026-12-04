@@ -388,7 +388,7 @@ check("2022년 기부처 수", res["p2022recCount"] == "{:,}곳".format(r2022["c
 print("\n[CSV 기간 연동]")
 check("공기업 CSV 헤더 14열", len(res["corpCsvHeader"].split(",")) == 14, res["corpCsvHeader"])
 check("공기업 CSV 5개년 150행", res["corpCsvRows"] == 1 + 150 + 1, res["corpCsvRows"])
-check("기부처 CSV 헤더 13열", len(res["recCsvHeader"].split(",")) == 13, res["recCsvHeader"])
+check("기부처 CSV 헤더 13열", len(res["recCsvHeader"].split(",")) == 13 and res["recCsvHeader"].startswith("순위,대표기부처,분야,"), res["recCsvHeader"])
 check("기부처 CSV 5개년 {:,}행".format(r5["count"]), res["recCsvRows"] == 1 + r5["count"] + 1, res["recCsvRows"])
 check("공기업 CSV 2024년 30행", res["corpCsvSingleRows"] == 1 + 30 + 1, res["corpCsvSingleRows"])
 check("공기업 CSV 2024년 연도 열", res["corpCsvSingleHeaderYear"] == "2024", res["corpCsvSingleHeaderYear"])

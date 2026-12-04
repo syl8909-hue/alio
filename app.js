@@ -883,7 +883,7 @@
 
     var header = ['순위', '대표기부처', '분야'];
     ys.forEach(function (y) { header.push(y + '년(원)'); });
-    header.push('합계(원)', '기부건수', '기부공기업수', '공기업별내역', '원본표기');
+    header.push('합계(원)', '기부건수', '기부공기업수', '공기업별내역', '원본표기(전체 5개년)');
     var rows = [header];
 
     list.forEach(function (r, idx) {
