@@ -224,6 +224,7 @@ a:hover { text-decoration: underline; }
 .trend-delta.down { color: #e11d48; }
 .trend.is-five .trend-val { font-size: 13px; }
 .trend.is-five .trend-delta { font-size: 11px; }
+.trend.is-single { justify-content: center; }
 .trend.is-single .trend-bar-wrap { height: 92px; }
 
 /* ------------------------------ 기간 선택 ----------------------------- */
@@ -346,6 +347,9 @@ a:hover { text-decoration: underline; }
 table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 #tbl.is-wide { font-size: 12.5px; }
 #tbl.is-wide thead th, #tbl.is-wide tbody td { padding-left: 8px; padding-right: 8px; }
+#rtbl.is-wide { font-size: 12px; }
+#rtbl.is-wide thead th, #rtbl.is-wide tbody td { padding-left: 6px; padding-right: 6px; }
+#rtbl.is-wide .rec-name b { display: block; max-width: 190px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 thead th {
   position: sticky;
@@ -634,10 +638,10 @@ td.left { text-align: left; }
 .r-sub { display: block; font-size: 11.5px; color: var(--text-3); font-weight: 500; }
 
 /* --------------------------- 기부처 상세 시트 ------------------------- */
-.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.s-table.corps { font-size: 11.5px; }
-.s-table.corps th, .s-table.corps td { padding: 7px 8px; white-space: nowrap; }
-.s-table.corps td:first-child { max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 4px; }
+.s-table.corps { font-size: 11px; }
+.s-table.corps th, .s-table.corps td { padding: 7px 6px; white-space: nowrap; }
+.s-table.corps td:first-child { max-width: 130px; overflow: hidden; text-overflow: ellipsis; }
 .s-table.corps tfoot td { font-weight: 700; border-top: 2px solid var(--line-strong); border-bottom: 0; }
 
 .raw-list { display: flex; flex-direction: column; gap: 6px; }

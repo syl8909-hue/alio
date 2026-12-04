@@ -334,7 +334,7 @@
       }
     }
     $('stat-covered').textContent = covered + '/' + totalSlots;
-    $('stat-covered-sub').textContent = '기관 ' + s.institutionCount + '개사 × ' + ys.length + '개년 공시';
+    $('stat-covered-sub').textContent = '기관 ' + s.institutionCount + '개사 × ' + (ys.length > 1 ? ys.length + '개년' : '1년') + ' 공시';
     $('stat-parsed').textContent = parsed + '/' + totalSlots;
     $('stat-parsed-sub').textContent = '기부 건수·기부처 상세 확보';
 
@@ -369,7 +369,7 @@
     }
     var trend = $('trend');
     trend.innerHTML = html;
-    trend.style.gridTemplateColumns = 'repeat(' + ys.length + ', minmax(0, 1fr))';
+    trend.style.gridTemplateColumns = ys.length === 1 ? 'minmax(0, 220px)' : 'repeat(' + ys.length + ', minmax(0, 1fr))';
     trend.className = 'trend' + (ys.length === 1 ? ' is-single' : '') + (ys.length >= 5 ? ' is-five' : '');
 
     var volFirst = (per[String(ys[0])] || {}).volunteerTotalOfficial || 0;
@@ -483,6 +483,8 @@
       html += '</tr>';
     });
     $('rtbl-body').innerHTML = html;
+    var rt = $('rtbl');
+    if (rt) rt.className = (pIsMulti() && pYears().length >= 5) ? 'is-wide' : '';
   }
 
   function renderRecipientCards(list) {
