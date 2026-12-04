@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="ALIO 공시 '24. 사회공헌 활동' 기준, 공기업(시장형·준시장형) 30개사의 2023·2024·2025년 기부금액과 봉사활동 실적을 한눈에 비교합니다.">
+<meta name="theme-color" content="#0f172a">
+<title>공기업 사회공헌 3개년 비교 · ALIO</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='68' font-size='54' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'%3E%EC%82%AC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-top">
+      <p class="eyebrow">ALIO 공공기관 경영정보 공개시스템 · 24. 사회공헌 활동</p>
+      <h1>공기업 사회공헌 <span>3개년 비교</span></h1>
+      <p class="lede">시장형·준시장형 공기업 <strong id="hero-count">30</strong>개사의 <strong>2023 · 2024 · 2025</strong>년 기부금액과 봉사활동 실적을 공시 원문 그대로 비교합니다.</p>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" id="csv-btn" href="./data/alio_social_public_corp_3yr.csv" download>
+        <span aria-hidden="true">⬇</span> CSV 다운로드
+      </a>
+      <a class="btn btn-ghost" id="alio-btn" href="https://www.alio.go.kr/item/itemOrganList.do?reportFormRootNo=21502" target="_blank" rel="noopener">
+        ALIO 원문 <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="cards" aria-label="요약">
+    <article class="stat">
+      <p class="stat-label">대상 공기업</p>
+      <p class="stat-value" id="stat-inst">–</p>
+      <p class="stat-sub" id="stat-inst-sub">시장형 – · 준시장형 –</p>
+    </article>
+    <article class="stat">
+      <p class="stat-label">3개년 기부금액 합계</p>
+      <p class="stat-value" id="stat-total">–</p>
+      <p class="stat-sub" id="stat-total-sub">2023–2025 공시 금액</p>
+    </article>
+    <article class="stat">
+      <p class="stat-label">공시 수집</p>
+      <p class="stat-value" id="stat-covered">–</p>
+      <p class="stat-sub" id="stat-covered-sub">기관 × 연도</p>
+    </article>
+    <article class="stat">
+      <p class="stat-label">기부내역 엑셀 파싱</p>
+      <p class="stat-value" id="stat-parsed">–</p>
+      <p class="stat-sub" id="stat-parsed-sub">건수·기부처 상세</p>
+    </article>
+  </section>
+
+  <section class="panel" aria-label="연도별 추이">
+    <div class="panel-head">
+      <h2>연도별 기부금액 추이</h2>
+      <p class="panel-sub" id="trend-sub">단위: 억원</p>
+    </div>
+    <div class="trend" id="trend"></div>
+  </section>
+
+  <section class="controls" aria-label="검색과 필터">
+    <div class="search">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="q" type="search" placeholder="기관명 또는 주무부처 검색" autocomplete="off" aria-label="기관명 검색">
+    </div>
+    <div class="chips" id="type-chips" role="group" aria-label="기관 유형">
+      <button class="chip is-on" data-type="전체" type="button">전체</button>
+      <button class="chip" data-type="시장형" type="button">시장형</button>
+      <button class="chip" data-type="준시장형" type="button">준시장형</button>
+    </div>
+    <div class="chips" id="year-chips" role="group" aria-label="연도">
+      <button class="chip" data-year="2025" type="button">2025</button>
+      <button class="chip" data-year="2024" type="button">2024</button>
+      <button class="chip" data-year="2023" type="button">2023</button>
+      <button class="chip is-on" data-year="all" type="button">3년 비교</button>
+    </div>
+    <div class="sort-wrap">
+      <label for="sort" class="sr-only">정렬</label>
+      <select id="sort">
+        <option value="amount-desc">기부금액 높은순</option>
+        <option value="amount-asc">기부금액 낮은순</option>
+        <option value="growth-desc">증감률 높은순</option>
+        <option value="name">기관명 가나다순</option>
+      </select>
+    </div>
+  </section>
+
+  <div class="meta-line">
+    <p id="result-count">–</p>
+    <p id="disclosure-line" class="muted">–</p>
+  </div>
+
+  <main>
+    <div id="table-wrap" class="table-wrap">
+      <table id="tbl">
+        <thead id="tbl-head"></thead>
+        <tbody id="tbl-body"></tbody>
+      </table>
+    </div>
+    <div id="card-list" class="card-list"></div>
+    <p id="empty" class="empty" hidden>조건에 맞는 기관이 없습니다.</p>
+    <p id="loading" class="empty">데이터를 불러오는 중…</p>
+    <p id="error" class="empty error" hidden></p>
+  </main>
+
+  <footer class="foot">
+    <p><strong>출처</strong> · ALIO 공공기관 경영정보 공개시스템 <a href="https://www.alio.go.kr" target="_blank" rel="noopener">alio.go.kr</a> 「24. 사회공헌 활동」 정기공시(2026년 2분기, 기준일 2025-12-31)</p>
+    <p><strong>수치</strong> · 기부금액·봉사활동 횟수는 각 기관 공시 본문의 요약표 값, 건수·기부처는 첨부 엑셀(기부내역) 파싱 결과입니다. 기관이 첨부파일을 다르게 작성한 경우 파싱값이 공시 금액과 일부 다를 수 있어 차이를 표시합니다.</p>
+    <p class="muted" id="generated">–</p>
+  </footer>
+</div>
+
+<!-- 기관 상세 -->
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-backdrop" data-close="1"></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <button class="sheet-close" type="button" data-close="1" aria-label="닫기">✕</button>
+    <div id="sheet-body"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

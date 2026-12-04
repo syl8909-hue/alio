@@ -1,0 +1,5729 @@
+{
+ "generated_at": "2026-12-04T11:24:49+09:00",
+ "source": {
+  "site": "ALIO 공공기관 경영정보 공개시스템",
+  "baseUrl": "https://www.alio.go.kr",
+  "listEndpoint": "https://www.alio.go.kr/item/itemOrganListJung.json",
+  "reportFormRootNo": "21502",
+  "reportName": "24. 사회공헌 활동",
+  "institutionTypes": [
+   "공기업(시장형)",
+   "공기업(준시장형)"
+  ],
+  "note": "공시 본문 요약표(기부금액·봉사활동 횟수)와 기부 상세 엑셀 파싱 결과를 함께 제공합니다."
+ },
+ "disclosurePeriod": {
+  "critYyyy": "2026",
+  "critQuar": "2",
+  "quartNa": "2분기"
+ },
+ "years": [
+  2023,
+  2024,
+  2025
+ ],
+ "summary": {
+  "institutionCount": 30,
+  "marketTypeCount": 14,
+  "quasiMarketTypeCount": 16,
+  "institutionsWithDisclosure": 30,
+  "institutionsWithParsedData": 30,
+  "grandDonationTotal3yr": 592290611101,
+  "perYear": {
+   "2023": {
+    "institutionsWithData": 30,
+    "donationTotalOfficial": 188726532189,
+    "volunteerTotalOfficial": 17535,
+    "parsedInstitutions": 30,
+    "attachmentCount": 60
+   },
+   "2024": {
+    "institutionsWithData": 30,
+    "donationTotalOfficial": 204115610430,
+    "volunteerTotalOfficial": 18355,
+    "parsedInstitutions": 30,
+    "attachmentCount": 60
+   },
+   "2025": {
+    "institutionsWithData": 30,
+    "donationTotalOfficial": 199448468482,
+    "volunteerTotalOfficial": 20736,
+    "parsedInstitutions": 30,
+    "attachmentCount": 60
+   }
+  }
+ },
+ "institutions": [
+  {
+   "apbaId": "C0005",
+   "name": "(주)강원랜드",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "산업통상부",
+   "disclosureNo": "2026070903211732",
+   "submissionNo": "2026070610433135",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0005&reportFormRootNo=21502&disclosureNo=2026070903211732",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211732/doc.html",
+   "submittedDate": "2026년 07월 06일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 20867755538,
+     "volunteerOfficial": 417,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 (주)강원랜드 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211732"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023 강원랜드 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211732"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 20867755538,
+      "official_total": 20867755538,
+      "count": 152,
+      "first_date": "2023-01-11",
+      "last_date": "2023-12-29",
+      "recipient_count": 143,
+      "top_recipients": [
+       {
+        "name": "(재)강원랜드 사회공헌재단",
+        "amount": 12000000000
+       },
+       {
+        "name": "사단법인 점프",
+        "amount": 2339556219
+       },
+       {
+        "name": "강원랜드 산림힐링재단",
+        "amount": 2200000000
+       },
+       {
+        "name": "밥상공동체복지재단",
+        "amount": 800000000
+       },
+       {
+        "name": "강원사회복지공동모금회",
+        "amount": 600000000
+       }
+      ],
+      "sheets": [
+       "2023년 기부실적"
+      ],
+      "fileTotal": 20867755538,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 20446242297,
+     "volunteerOfficial": 447,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 (주)강원랜드 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211732"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024 강원랜드 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211732"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 20446242297,
+      "official_total": 20446242297,
+      "count": 148,
+      "first_date": "2024-01-12",
+      "last_date": "2024-12-31",
+      "recipient_count": 139,
+      "top_recipients": [
+       {
+        "name": "(재)강원랜드 사회공헌재단",
+        "amount": 12000000000
+       },
+       {
+        "name": "강원랜드 산림힐링재단",
+        "amount": 3000000000
+       },
+       {
+        "name": "사단법인 점프",
+        "amount": 2317539710
+       },
+       {
+        "name": "강원 사회복지공동모금회(지정기탁)",
+        "amount": 474917429
+       },
+       {
+        "name": "한국사회복지협의회",
+        "amount": 398807381
+       }
+      ],
+      "sheets": [
+       "2024년 기부실적"
+      ],
+      "fileTotal": 20446242297,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 22966460875,
+     "volunteerOfficial": 1274,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 (주)강원랜드 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211732"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025 강원랜드 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211732"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 22966460875,
+      "official_total": 22966460875,
+      "count": 157,
+      "first_date": "2025-01-09",
+      "last_date": "2025-12-31",
+      "recipient_count": 144,
+      "top_recipients": [
+       {
+        "name": "(재)강원랜드 사회공헌재단",
+        "amount": 14000000000
+       },
+       {
+        "name": "강원랜드 산림힐링재단",
+        "amount": 3000000000
+       },
+       {
+        "name": "사단법인 점프",
+        "amount": 2169479191
+       },
+       {
+        "name": "한국사회복지협의회",
+        "amount": 484800719
+       },
+       {
+        "name": "사회복지공동모금회 강원도지회",
+        "amount": 350000000
+       }
+      ],
+      "sheets": [
+       "2025년 기부실적"
+      ],
+      "fileTotal": 22966460875,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0105",
+   "name": "인천국제공항공사",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211471",
+   "submissionNo": "2026070910442814",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0105&reportFormRootNo=21502&disclosureNo=2026070903211471",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211471/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 14291229546,
+     "volunteerOfficial": 14,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023 연간 기부실적_최종.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211471"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년도 봉사활동 실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211471"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 14291229546,
+      "official_total": 14291229546,
+      "count": 88,
+      "first_date": "2023-01-16",
+      "last_date": "2023-12-28",
+      "recipient_count": 66,
+      "top_recipients": [
+       {
+        "name": "재단법인 공항꿈나무재단",
+        "amount": 5515874465
+       },
+       {
+        "name": "인천하늘교육재단",
+        "amount": 3200000000
+       },
+       {
+        "name": "사회복지공동모금회인천지회",
+        "amount": 1375540000
+       },
+       {
+        "name": "중구청",
+        "amount": 700000000
+       },
+       {
+        "name": "한국메세나협회",
+        "amount": 500000000
+       }
+      ],
+      "sheets": [
+       "23년 기부내역"
+      ],
+      "fileTotal": 14291229546,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 23858101352,
+     "volunteerOfficial": 10,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024 연간 기부실적_최종.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211471"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년도 봉사활동 실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211471"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 23858101352,
+      "official_total": 23858101352,
+      "count": 94,
+      "first_date": "2024-02-05",
+      "last_date": "2024-12-31",
+      "recipient_count": 58,
+      "top_recipients": [
+       {
+        "name": "재단법인 공항꿈나무재단",
+        "amount": 8094328708
+       },
+       {
+        "name": "인천하늘교육재단",
+        "amount": 3200000000
+       },
+       {
+        "name": "인천하늘고등학교",
+        "amount": 2156484000
+       },
+       {
+        "name": "사회복지공동모금회인천지회",
+        "amount": 1967000000
+       },
+       {
+        "name": "중구청",
+        "amount": 1111077000
+       }
+      ],
+      "sheets": [
+       "24년 기부내역"
+      ],
+      "fileTotal": 23858101352,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 13942666730,
+     "volunteerOfficial": 14,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025 연간 기부실적_최종.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211471"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년도 봉사활동 실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211471"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 13942666730,
+      "official_total": 13942666730,
+      "count": 81,
+      "first_date": "2025-02-19",
+      "last_date": "2025-12-30",
+      "recipient_count": 61,
+      "top_recipients": [
+       {
+        "name": "인천하늘교육재단",
+        "amount": 3700000000
+       },
+       {
+        "name": "사회복지공동모금회인천지회",
+        "amount": 2075000000
+       },
+       {
+        "name": "(사)한국메세나협회",
+        "amount": 1200000000
+       },
+       {
+        "name": "사단법인 점프",
+        "amount": 1050000000
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 1000000000
+       }
+      ],
+      "sheets": [
+       "24년 기부내역"
+      ],
+      "fileTotal": 13942666730,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0147",
+   "name": "한국가스공사",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "산업통상부",
+   "disclosureNo": "2026070903211495",
+   "submissionNo": "2026070910442067",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0147&reportFormRootNo=21502&disclosureNo=2026070903211495",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211495/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 13105101698,
+     "volunteerOfficial": 102,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 한국가스공사 기부내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211495"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "23년 봉사활동 보고서.hwpx",
+      "type": "HWPX",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211495"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 13105101698,
+      "official_total": 13105101698,
+      "count": 540,
+      "first_date": "2023-01-06",
+      "last_date": "2023-12-28",
+      "recipient_count": 269,
+      "top_recipients": [
+       {
+        "name": "사회복지법인사회복지공동모금회",
+        "amount": 2309504790
+       },
+       {
+        "name": "인천광역시 연수구",
+        "amount": 2169000000
+       },
+       {
+        "name": "경기도 평택시",
+        "amount": 1422000000
+       },
+       {
+        "name": "통영시청",
+        "amount": 1195000000
+       },
+       {
+        "name": "삼척시청",
+        "amount": 757000000
+       }
+      ],
+      "sheets": [
+       "2023년"
+      ],
+      "fileTotal": 13105101698,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 13289211173,
+     "volunteerOfficial": 189,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 한국가스공사 기부내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211495"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "24년 봉사활동 보고서.hwpx",
+      "type": "HWPX",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211495"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 13289211173,
+      "official_total": 13289211173,
+      "count": 491,
+      "first_date": "2024-01-10",
+      "last_date": "2024-12-31",
+      "recipient_count": 262,
+      "top_recipients": [
+       {
+        "name": "사회복지법인사회복지공동모금회",
+        "amount": 2662000000
+       },
+       {
+        "name": "인천광역시 연수구청",
+        "amount": 2166000000
+       },
+       {
+        "name": "경기도 평택시",
+        "amount": 1467000000
+       },
+       {
+        "name": "통영시청",
+        "amount": 1238000000
+       },
+       {
+        "name": "삼척시청",
+        "amount": 767000000
+       }
+      ],
+      "sheets": [
+       "2024년"
+      ],
+      "fileTotal": 13289211173,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 19113651396,
+     "volunteerOfficial": 201,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 한국가스공사 기부내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211495"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "25년 봉사활동 보고서.hwpx",
+      "type": "HWPX",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211495"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 19113651396,
+      "official_total": 19113651396,
+      "count": 467,
+      "first_date": "2025-01-14",
+      "last_date": "2025-12-31",
+      "recipient_count": 260,
+      "top_recipients": [
+       {
+        "name": "한국에너지재단",
+        "amount": 5000000000
+       },
+       {
+        "name": "사회복지법인사회복지공동모금회",
+        "amount": 2696100000
+       },
+       {
+        "name": "인천광역시 연수구",
+        "amount": 1956000000
+       },
+       {
+        "name": "경기도 평택시",
+        "amount": 1433000000
+       },
+       {
+        "name": "통영시청",
+        "amount": 1128000000
+       }
+      ],
+      "sheets": [
+       "2025년"
+      ],
+      "fileTotal": 19113651396,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0157",
+   "name": "한국공항공사",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211454",
+   "submissionNo": "2026070910443354",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0157&reportFormRootNo=21502&disclosureNo=2026070903211454",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211454/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 1895908400,
+     "volunteerOfficial": 328,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "fy2023 기부실적_공시.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211454"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023 봉사활동 실적_공시.hwpx",
+      "type": "HWPX",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211454"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1895908400,
+      "official_total": 1895908400,
+      "count": 141,
+      "first_date": "2023-01-02",
+      "last_date": "2023-12-28",
+      "recipient_count": 78,
+      "top_recipients": [
+       {
+        "name": "(재)함께일하는재단",
+        "amount": 590000000
+       },
+       {
+        "name": "(사)한국국제기아대책기구",
+        "amount": 340000000
+       },
+       {
+        "name": "재단법인 해피빈",
+        "amount": 320000000
+       },
+       {
+        "name": "(재)서울그린트러스트",
+        "amount": 200000000
+       },
+       {
+        "name": "사단법인 굿네이버스 인터내셔날",
+        "amount": 70000000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 1895908400,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 1529495020,
+     "volunteerOfficial": 246,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "fy2024 기부실적_공시.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211454"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024 봉사활동 실적_공시.hwpx",
+      "type": "HWPX",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211454"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1529495020,
+      "official_total": 1529495020,
+      "count": 150,
+      "first_date": "2024-01-18",
+      "last_date": "2024-12-31",
+      "recipient_count": 91,
+      "top_recipients": [
+       {
+        "name": "(재)함께일하는재단",
+        "amount": 540000000
+       },
+       {
+        "name": "사회복지법인 세이브더칠드런코리아",
+        "amount": 335000000
+       },
+       {
+        "name": "(재)서울그린트러스트",
+        "amount": 100000000
+       },
+       {
+        "name": "사단법인 따뜻한 하루",
+        "amount": 98408000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 95000000
+       }
+      ],
+      "sheets": [
+       "2024년"
+      ],
+      "fileTotal": 1529495020,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 2059906228,
+     "volunteerOfficial": 562,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "fy2025 기부실적_공시.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211454"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025 봉사활동 실적_공시.hwpx",
+      "type": "HWPX",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211454"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2059906228,
+      "official_total": 2059906228,
+      "count": 155,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-30",
+      "recipient_count": 86,
+      "top_recipients": [
+       {
+        "name": "(재)함께일하는재단",
+        "amount": 624500000
+       },
+       {
+        "name": "사회복지법인 세이브더칠드런코리아",
+        "amount": 335000000
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 180000000
+       },
+       {
+        "name": "(사)한국국제기아대책기구",
+        "amount": 120000000
+       },
+       {
+        "name": "(사)전국재해구호협회",
+        "amount": 100000000
+       }
+      ],
+      "sheets": [
+       "2025"
+      ],
+      "fileTotal": 2059906228,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0042",
+   "name": "한국남동발전(주)",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211650",
+   "submissionNo": "2026070810437048",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0042&reportFormRootNo=21502&disclosureNo=2026070903211650",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211650/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 8030346498,
+     "volunteerOfficial": 1157,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 기부금 집행내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211650"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 봉사활동 보고서.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211650"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 8030346498,
+      "official_total": 8030346498,
+      "count": 321,
+      "first_date": "2023-01-10",
+      "last_date": "2023-12-28",
+      "recipient_count": 114,
+      "top_recipients": [
+       {
+        "name": "한국에너지공과대학",
+        "amount": 5529000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 1104834050
+       },
+       {
+        "name": "성남시사회복지협의회",
+        "amount": 130000000
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 105000000
+       },
+       {
+        "name": "마산시니어클럽",
+        "amount": 100000000
+       }
+      ],
+      "sheets": [
+       "2023년"
+      ],
+      "fileTotal": 8030346498,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 11611969547,
+     "volunteerOfficial": 1278,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 기부금 집행내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211650"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 봉사활동 보고서.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211650"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 11611969547,
+      "official_total": 11611969547,
+      "count": 380,
+      "first_date": "2024-01-10",
+      "last_date": "2024-12-31",
+      "recipient_count": 128,
+      "top_recipients": [
+       {
+        "name": "한국에너지공과대학",
+        "amount": 8890000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 1238576410
+       },
+       {
+        "name": "(사)대한노인회",
+        "amount": 170460000
+       },
+       {
+        "name": "안산시니어클럽",
+        "amount": 100000000
+       },
+       {
+        "name": "경남사회복지협의회",
+        "amount": 88904540
+       }
+      ],
+      "sheets": [
+       "2024년"
+      ],
+      "fileTotal": 11611969547,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 7948559527,
+     "volunteerOfficial": 1167,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 기부금 집행내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211650"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 봉사활동 보고서.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211650"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 7948559527,
+      "official_total": 7948559527,
+      "count": 490,
+      "first_date": "2025-01-10",
+      "last_date": "2025-12-31",
+      "recipient_count": 172,
+      "top_recipients": [
+       {
+        "name": "한국에너지공과대학",
+        "amount": 3585000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 1700561910
+       },
+       {
+        "name": "경남사회복지협의회",
+        "amount": 439141400
+       },
+       {
+        "name": "경남메세나협회",
+        "amount": 202000000
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 114005000
+       }
+      ],
+      "sheets": [
+       "2025년"
+      ],
+      "fileTotal": 7948559527,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0043",
+   "name": "한국남부발전(주)",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211563",
+   "submissionNo": "2026070910440371",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0043&reportFormRootNo=21502&disclosureNo=2026070903211563",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211563/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 8708349790,
+     "volunteerOfficial": 250,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 기부 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211563"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211563"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 8708349790,
+      "official_total": 8708349790,
+      "count": 251,
+      "first_date": "2023-01-11",
+      "last_date": "2023-12-31",
+      "recipient_count": 96,
+      "top_recipients": [
+       {
+        "name": "한국에너지공과대학교",
+        "amount": 5529000000
+       },
+       {
+        "name": "제주특별자치도청 에너지산업과",
+        "amount": 1000000000
+       },
+       {
+        "name": "부산사하시니어클럽",
+        "amount": 250000000
+       },
+       {
+        "name": "어린이재단",
+        "amount": 211171363
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 203837828
+       }
+      ],
+      "sheets": [
+       "2023년"
+      ],
+      "fileTotal": 8708349790,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 11340615791,
+     "volunteerOfficial": 187,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 기부 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211563"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211563"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 11340615791,
+      "official_total": 11340615791,
+      "count": 272,
+      "first_date": "2024-01-05",
+      "last_date": "2024-12-31",
+      "recipient_count": 91,
+      "top_recipients": [
+       {
+        "name": "한국에너지공과대학교",
+        "amount": 8890000000
+       },
+       {
+        "name": "용당리마을회",
+        "amount": 483000000
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 296625372
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 272165164
+       },
+       {
+        "name": "부산사하시니어클럽",
+        "amount": 250000000
+       }
+      ],
+      "sheets": [
+       "2024년"
+      ],
+      "fileTotal": 11340615791,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 6895598999,
+     "volunteerOfficial": 135,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 기부 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211563"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211563"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 6895598999,
+      "official_total": 6895598999,
+      "count": 286,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31",
+      "recipient_count": 107,
+      "top_recipients": [
+       {
+        "name": "한국에너지공과대학교",
+        "amount": 3585000000
+       },
+       {
+        "name": "어린이재단",
+        "amount": 612764488
+       },
+       {
+        "name": "부산사하시니어클럽",
+        "amount": 250000000
+       },
+       {
+        "name": "사회복지공동모금회 경상북도지회",
+        "amount": 230005000
+       },
+       {
+        "name": "수산2리마을회",
+        "amount": 200000000
+       }
+      ],
+      "sheets": [
+       "2025년"
+      ],
+      "fileTotal": 6895598999,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0183",
+   "name": "한국도로공사",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211672",
+   "submissionNo": "2026070710436123",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0183&reportFormRootNo=21502&disclosureNo=2026070903211672",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211672/doc.html",
+   "submittedDate": "2026년 07월 07일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 2383450900,
+     "volunteerOfficial": 357,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "기부(2023).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211672"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "보고서(2023).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211672"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2383450900,
+      "official_total": 2383450900,
+      "count": 524,
+      "first_date": "2023-01-02",
+      "last_date": "2023-12-31",
+      "recipient_count": 303,
+      "top_recipients": [
+       {
+        "name": "(사단법인)한국도로협회",
+        "amount": 420000000
+       },
+       {
+        "name": "경상북도인재평생교육원진흥원",
+        "amount": 200000000
+       },
+       {
+        "name": "사회복지공동모금회 경상북도지회",
+        "amount": 174184000
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 135560000
+       },
+       {
+        "name": "사단법인 더나은세상",
+        "amount": 135000000
+       }
+      ],
+      "sheets": [
+       "2023"
+      ],
+      "fileTotal": 2383450900,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 3072963400,
+     "volunteerOfficial": 382,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "기부(2024).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211672"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "보고서(2024).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211672"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 3072963400,
+      "official_total": 3072963400,
+      "count": 469,
+      "first_date": "2024-01-10",
+      "last_date": "2024-12-31",
+      "recipient_count": 301,
+      "top_recipients": [
+       {
+        "name": "(사단법인)한국도로협회",
+        "amount": 930000000
+       },
+       {
+        "name": "한국지능형교통체계협회",
+        "amount": 300000000
+       },
+       {
+        "name": "경상북도인재평생교육진흥원",
+        "amount": 200000000
+       },
+       {
+        "name": "한국국제기아대책기구",
+        "amount": 150000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 122900000
+       }
+      ],
+      "sheets": [
+       "2024"
+      ],
+      "fileTotal": 3072963400,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 3498493600,
+     "volunteerOfficial": 333,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "기부(2025).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211672"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "보고서(2025).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211672"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 3498493600,
+      "official_total": 3498493600,
+      "count": 471,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31",
+      "recipient_count": 311,
+      "top_recipients": [
+       {
+        "name": "(사단법인)한국도로협회",
+        "amount": 680000000
+       },
+       {
+        "name": "한국지능형교통체계협회",
+        "amount": 511400000
+       },
+       {
+        "name": "한국도로협회",
+        "amount": 300000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 219395000
+       },
+       {
+        "name": "경상북도인재평생교육진흥원",
+        "amount": 200000000
+       }
+      ],
+      "sheets": [
+       "2025"
+      ],
+      "fileTotal": 3498493600,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0066",
+   "name": "한국동서발전(주)",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211628",
+   "submissionNo": "2026070810437705",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0066&reportFormRootNo=21502&disclosureNo=2026070903211628",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211628/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 1559928570,
+     "volunteerOfficial": 167,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년도 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211628"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 동서발전 봉사활동 요약보고.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211628"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1559928570,
+      "official_total": 1559928570,
+      "count": 214,
+      "first_date": "2023-01-04",
+      "last_date": "2023-12-29",
+      "recipient_count": 102,
+      "top_recipients": [
+       {
+        "name": "충청남도청",
+        "amount": 270000000
+       },
+       {
+        "name": "당진시복지재단",
+        "amount": 187519400
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 161590000
+       },
+       {
+        "name": "사회복지공동모금회 울산광역시지회",
+        "amount": 109632300
+       },
+       {
+        "name": "재단법인 당진장학회",
+        "amount": 100000000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 1559928570,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 1897448569,
+     "volunteerOfficial": 195,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년도 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211628"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 동서발전 봉사활동 요약보고.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211628"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1897448569,
+      "official_total": 1897448569,
+      "count": 234,
+      "first_date": "2024-01-08",
+      "last_date": "2024-12-31",
+      "recipient_count": 103,
+      "top_recipients": [
+       {
+        "name": "충청남도",
+        "amount": 820182100
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 126972267
+       },
+       {
+        "name": "재단법인 당진시복지재단",
+        "amount": 97529000
+       },
+       {
+        "name": "사단법인 한국주택에너지진단사협회",
+        "amount": 73792100
+       },
+       {
+        "name": "(재)당진장학회",
+        "amount": 50000000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 1897448569,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 5223208062,
+     "volunteerOfficial": 196,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년도 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211628"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 동서발전 봉사활동 요약보고.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211628"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 5223208062,
+      "official_total": 5223208062,
+      "count": 222,
+      "first_date": "2025-01-02",
+      "last_date": "2025-12-31",
+      "recipient_count": 115,
+      "top_recipients": [
+       {
+        "name": "(사)한국주택에너지진단사협회",
+        "amount": 2816045142
+       },
+       {
+        "name": "충청남도청",
+        "amount": 571240000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 488444833
+       },
+       {
+        "name": "충청남도",
+        "amount": 250000000
+       },
+       {
+        "name": "충남신용보증재단",
+        "amount": 100000000
+       }
+      ],
+      "sheets": [
+       "2025년도 기부내역"
+      ],
+      "fileTotal": 5223208062,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0082",
+   "name": "한국서부발전(주)",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211517",
+   "submissionNo": "2026070910441592",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0082&reportFormRootNo=21502&disclosureNo=2026070903211517",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211517/doc.html",
+   "submittedDate": "2026년 07월 02일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 15097370926,
+     "volunteerOfficial": 404,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 한국서부발전 기부 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211517"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 한국서부발전 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211517"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 15097370926,
+      "official_total": 15097370926,
+      "count": 233,
+      "first_date": "2023-01-03",
+      "last_date": "2023-12-28",
+      "recipient_count": 106,
+      "top_recipients": [
+       {
+        "name": "충청남도청",
+        "amount": 5786049400
+       },
+       {
+        "name": "한국에너지공과대학",
+        "amount": 5529000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 충청남도지회",
+        "amount": 1185581488
+       },
+       {
+        "name": "대중소기업농어업협력재단",
+        "amount": 900000000
+       },
+       {
+        "name": "사회복지법인 태안군사회복지협의회",
+        "amount": 325586430
+       }
+      ],
+      "sheets": [
+       "Sheet"
+      ],
+      "fileTotal": 15097370926,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 14153289286,
+     "volunteerOfficial": 420,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 한국서부발전 기부 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211517"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 한국서부발전 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211517"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 14153289286,
+      "official_total": 14153289286,
+      "count": 177,
+      "first_date": "2024-01-08",
+      "last_date": "2024-12-31",
+      "recipient_count": 77,
+      "top_recipients": [
+       {
+        "name": "한국에너지공과대학교",
+        "amount": 8890000000
+       },
+       {
+        "name": "대중소기업농어업협력재단",
+        "amount": 1743000000
+       },
+       {
+        "name": "충청남도청",
+        "amount": 890291370
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 충청남도지회",
+        "amount": 628321841
+       },
+       {
+        "name": "사회복지법인 한국사회복지협의회",
+        "amount": 520000000
+       }
+      ],
+      "sheets": [
+       "Sheet"
+      ],
+      "fileTotal": 14153289286,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 9397362006,
+     "volunteerOfficial": 362,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 한국서부발전 기부 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211517"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 한국서부발전 봉사활동 실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211517"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 9397362006,
+      "official_total": 9397362006,
+      "count": 172,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-31",
+      "recipient_count": 81,
+      "top_recipients": [
+       {
+        "name": "한국에너지공과대학교",
+        "amount": 3585000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 충청남도지회",
+        "amount": 1131467320
+       },
+       {
+        "name": "대중소기업농어업협력재단",
+        "amount": 1000000000
+       },
+       {
+        "name": "충청남도청",
+        "amount": 887485000
+       },
+       {
+        "name": "청운대학교 산학협력단",
+        "amount": 400000000
+       }
+      ],
+      "sheets": [
+       "Sheet"
+      ],
+      "fileTotal": 9397362006,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0214",
+   "name": "한국석유공사",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "산업통상부",
+   "disclosureNo": "2026070903211575",
+   "submissionNo": "2026070810439879",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0214&reportFormRootNo=21502&disclosureNo=2026070903211575",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211575/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 1421125197,
+     "volunteerOfficial": 78,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "기부_석유공사_2023.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211575"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "봉사_석유공사_2023.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211575"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1423418459,
+      "official_total": 1423418459,
+      "count": 117,
+      "first_date": "2023-01-30",
+      "last_date": "2023-12-31",
+      "recipient_count": 55,
+      "top_recipients": [
+       {
+        "name": "한국개발연구원 국제정책대학원대학교",
+        "amount": 885799020
+       },
+       {
+        "name": "베트남 현지 취약계층",
+        "amount": 205361989
+       },
+       {
+        "name": "사회복지공동모금회 울산광역시지회",
+        "amount": 84822300
+       },
+       {
+        "name": "울산중구가족센터",
+        "amount": 31600000
+       },
+       {
+        "name": "사회복지공동모금회 경기도지회",
+        "amount": 23358610
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 1423418459,
+      "matchOfficial": false,
+      "note": "첨부파일 합계(1,423,418,459원)와 공시 금액(1,421,125,197원)이 2,293,262원 다름"
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 751303617,
+     "volunteerOfficial": 73,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "기부_석유공사_2024.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211575"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "봉사_석유공사_2024.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211575"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 761599427,
+      "official_total": 761599427,
+      "count": 106,
+      "first_date": "2024-02-21",
+      "last_date": "2024-12-31",
+      "recipient_count": 58,
+      "top_recipients": [
+       {
+        "name": "한국개발연구원 국제정책대학원대학교",
+        "amount": 194255002
+       },
+       {
+        "name": "베트남 현지 사회공헌활동",
+        "amount": 190784925
+       },
+       {
+        "name": "사회복지공동모금회 울산광역시지회",
+        "amount": 88828000
+       },
+       {
+        "name": "울산광역시장애인종합복지관",
+        "amount": 43000000
+       },
+       {
+        "name": "울산중구가족센터",
+        "amount": 27000000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 761599427,
+      "matchOfficial": false,
+      "note": "첨부파일 합계(761,599,427원)와 공시 금액(751,303,617원)이 10,295,810원 다름"
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 823228893,
+     "volunteerOfficial": 78,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "기부_석유공사_2025.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211575"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "봉사_석유공사_2025.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211575"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 837454189,
+      "official_total": 837454189,
+      "count": 108,
+      "first_date": "2025-01-24",
+      "last_date": "2025-12-31",
+      "recipient_count": 49,
+      "top_recipients": [
+       {
+        "name": "한국개발연구원국제정책대학원대학교",
+        "amount": 389076499
+       },
+       {
+        "name": "사회복지공동모금회 울산광역시지회",
+        "amount": 120851400
+       },
+       {
+        "name": "베트남 현지 사회공헌활동",
+        "amount": 56164190
+       },
+       {
+        "name": "울산중구가족센터",
+        "amount": 32700000
+       },
+       {
+        "name": "울산광역시장애인종합복지관",
+        "amount": 30000000
+       }
+      ],
+      "sheets": [
+       "2025"
+      ],
+      "fileTotal": 837454189,
+      "matchOfficial": false,
+      "note": "첨부파일 합계(837,454,189원)와 공시 금액(823,228,893원)이 14,225,296원 다름"
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0220",
+   "name": "한국수력원자력(주)",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211663",
+   "submissionNo": "2026070710436500",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0220&reportFormRootNo=21502&disclosureNo=2026070903211663",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211663/doc.html",
+   "submittedDate": "2026년 07월 07일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 9620946255,
+     "volunteerOfficial": 1665,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "기부실적(2023).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211663"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "보고서(2023).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211663"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 9620946255,
+      "official_total": 9620946255,
+      "count": 167,
+      "first_date": "2023-01-10",
+      "last_date": "2023-12-29",
+      "recipient_count": 91,
+      "top_recipients": [
+       {
+        "name": "사회복지법인밀알복지재단",
+        "amount": 2699250000
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 1611839620
+       },
+       {
+        "name": "사회복지공동모금회 경북지회",
+        "amount": 1319239380
+       },
+       {
+        "name": "사회복지법인 아이들과미래재단",
+        "amount": 1000000000
+       },
+       {
+        "name": "(재)한국에너지재단",
+        "amount": 1000000000
+       }
+      ],
+      "sheets": [
+       "2023 기부 실적"
+      ],
+      "fileTotal": 9620946255,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 9822515570,
+     "volunteerOfficial": 2911,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "기부실적(2024).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211663"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "보고서(2024).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211663"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 9822515570,
+      "official_total": 9822515570,
+      "count": 190,
+      "first_date": "2024-01-11",
+      "last_date": "2024-12-31",
+      "recipient_count": 98,
+      "top_recipients": [
+       {
+        "name": "한국에너지재단",
+        "amount": 2000000000
+       },
+       {
+        "name": "밀알복지재단",
+        "amount": 2000000000
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 1978119300
+       },
+       {
+        "name": "사회복지법인 아이들과미래재단",
+        "amount": 1000000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 938218770
+       }
+      ],
+      "sheets": [
+       "2024 기부 실적"
+      ],
+      "fileTotal": 9822515570,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 10935477498,
+     "volunteerOfficial": 3875,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "기부실적(2025).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211663"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "보고서(2025).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211663"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 10935477498,
+      "official_total": 10935477498,
+      "count": 202,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-30",
+      "recipient_count": 98,
+      "top_recipients": [
+       {
+        "name": "사회복지법인밀알복지",
+        "amount": 2033000000
+       },
+       {
+        "name": "(재)한국에너지재단",
+        "amount": 2000000000
+       },
+       {
+        "name": "사회복지법인 아이들과미래재단",
+        "amount": 1000000000
+       },
+       {
+        "name": "사회복지공동모금회 경북지회",
+        "amount": 850926800
+       },
+       {
+        "name": "사회복지법인 월드비전",
+        "amount": 769000000
+       }
+      ],
+      "sheets": [
+       "2025 기부 실적"
+      ],
+      "fileTotal": 10935477498,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0247",
+   "name": "한국전력공사",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211734",
+   "submissionNo": "2026070610433021",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0247&reportFormRootNo=21502&disclosureNo=2026070903211734",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211734/doc.html",
+   "submittedDate": "2026년 07월 06일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 3105517223,
+     "volunteerOfficial": 2369,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211734"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 봉사활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211734"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 3105517223,
+      "official_total": 3105517223,
+      "count": 221,
+      "first_date": "2023-01-11",
+      "last_date": "2023-12-28",
+      "recipient_count": 133,
+      "top_recipients": [
+       {
+        "name": "소상공인진흥공단(지자체 전통시장)",
+        "amount": 404942750
+       },
+       {
+        "name": "전국 취약계층",
+        "amount": 404419221
+       },
+       {
+        "name": "(사)사회복지공동모금회",
+        "amount": 300000000
+       },
+       {
+        "name": "(재)함께일하는재단",
+        "amount": 300000000
+       },
+       {
+        "name": "한국장학재단",
+        "amount": 100000000
+       }
+      ],
+      "sheets": [
+       "2023년"
+      ],
+      "fileTotal": 3105517223,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 3835228350,
+     "volunteerOfficial": 2082,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211734"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 봉사활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211734"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 3835228350,
+      "official_total": 3835228350,
+      "count": 208,
+      "first_date": "2024-01-08",
+      "last_date": "2024-12-31",
+      "recipient_count": 157,
+      "top_recipients": [
+       {
+        "name": "사회복지공동모금회",
+        "amount": 632431700
+       },
+       {
+        "name": "전국 취약계층",
+        "amount": 440028102
+       },
+       {
+        "name": "(재)함께일하는재단",
+        "amount": 320000000
+       },
+       {
+        "name": "재단법인환경재단",
+        "amount": 300000000
+       },
+       {
+        "name": "한국사회복지협의회",
+        "amount": 185000000
+       }
+      ],
+      "sheets": [
+       "2024년"
+      ],
+      "fileTotal": 3835228350,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 4553491342,
+     "volunteerOfficial": 2349,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211734"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 봉사활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211734"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 4553491342,
+      "official_total": 4553491342,
+      "count": 234,
+      "first_date": "2025-01-13",
+      "last_date": "2025-12-31",
+      "recipient_count": 171,
+      "top_recipients": [
+       {
+        "name": "전국재해구호협회",
+        "amount": 500000000
+       },
+       {
+        "name": "전국 취약계층",
+        "amount": 462816632
+       },
+       {
+        "name": "(재)함께일하는재단",
+        "amount": 400000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 282400000
+       },
+       {
+        "name": "재단법인환경재단",
+        "amount": 200000000
+       }
+      ],
+      "sheets": [
+       "2025년"
+      ],
+      "fileTotal": 4553491342,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0259",
+   "name": "한국중부발전(주)",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211744",
+   "submissionNo": "2026070610432036",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0259&reportFormRootNo=21502&disclosureNo=2026070903211744",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211744/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 5135340705,
+     "volunteerOfficial": 145,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "기부실적(2023년).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211744"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "사회공헌활동(2023년).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211744"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 5135340705,
+      "official_total": 5135340705,
+      "count": 350,
+      "first_date": "2023-01-02",
+      "last_date": "2023-12-31",
+      "recipient_count": 112,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 1176071500
+       },
+       {
+        "name": "충청남도청",
+        "amount": 906419720
+       },
+       {
+        "name": "사단법인 충남사회경제네트워크",
+        "amount": 654000000
+       },
+       {
+        "name": "(사)서면사랑후원회",
+        "amount": 294933500
+       },
+       {
+        "name": "제주특별자치도청",
+        "amount": 213546120
+       }
+      ],
+      "sheets": [
+       "2023"
+      ],
+      "fileTotal": 5135340705,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 5311847360,
+     "volunteerOfficial": 144,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "기부실적(2024년).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211744"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "사회공헌활동(2024년).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211744"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 5311847360,
+      "official_total": 5311847360,
+      "count": 337,
+      "first_date": "2024-01-03",
+      "last_date": "2024-12-31",
+      "recipient_count": 105,
+      "top_recipients": [
+       {
+        "name": "충청남도",
+        "amount": 999526530
+       },
+       {
+        "name": "충남사회복지공동모금회",
+        "amount": 755000000
+       },
+       {
+        "name": "사단법인 충남사회경제네트워크",
+        "amount": 648700000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 520121890
+       },
+       {
+        "name": "(사)서면사랑후원회",
+        "amount": 245729000
+       }
+      ],
+      "sheets": [
+       "2024"
+      ],
+      "fileTotal": 5311847360,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 5519703694,
+     "volunteerOfficial": 164,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "기부실적(2025년).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211744"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "사회공헌활동(2025년).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211744"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 5519703694,
+      "official_total": 5519703694,
+      "count": 346,
+      "first_date": "2025-01-06",
+      "last_date": "2025-12-31",
+      "recipient_count": 117,
+      "top_recipients": [
+       {
+        "name": "충남사회복지공동모금회",
+        "amount": 1001801290
+       },
+       {
+        "name": "충청남도",
+        "amount": 1001275000
+       },
+       {
+        "name": "사단법인 충남사회경제네트워크",
+        "amount": 646000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 624173000
+       },
+       {
+        "name": "재단법인 보령축제관광재단",
+        "amount": 200000000
+       }
+      ],
+      "sheets": [
+       "2025"
+      ],
+      "fileTotal": 5519703694,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0261",
+   "name": "한국지역난방공사",
+   "typeRaw": "공기업(시장형)",
+   "type": "시장형 공기업",
+   "typeShort": "시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211753",
+   "submissionNo": "2026070310431217",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0261&reportFormRootNo=21502&disclosureNo=2026070903211753",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211753/doc.html",
+   "submittedDate": "2026년 07월 03일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 2815166346,
+     "volunteerOfficial": 213,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "기부실적(2023).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211753"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "봉사활동 실적(2023).hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211753"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2815166346,
+      "official_total": 2815166346,
+      "count": 333,
+      "first_date": "2023-01-02",
+      "last_date": "2023-12-29",
+      "recipient_count": 132,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 굿네이버스(본사)",
+        "amount": 512000000
+       },
+       {
+        "name": "(재) 한국에너지재단",
+        "amount": 400000000
+       },
+       {
+        "name": "재단법인 성남문화재단",
+        "amount": 200000000
+       },
+       {
+        "name": "사단법인 굿피플인터내셔널",
+        "amount": 200000000
+       },
+       {
+        "name": "사단법인 임팩트얼라이언스",
+        "amount": 200000000
+       }
+      ],
+      "sheets": [
+       "2023"
+      ],
+      "fileTotal": 2815166346,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 2895375300,
+     "volunteerOfficial": 265,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "기부실적(2024).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211753"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "봉사활동 실적(2024).hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211753"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2895375300,
+      "official_total": 2895375300,
+      "count": 292,
+      "first_date": "2024-01-05",
+      "last_date": "2024-12-31",
+      "recipient_count": 140,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 굿네이버스 경기지역본부",
+        "amount": 524000000
+       },
+       {
+        "name": "(재) 한국에너지재단",
+        "amount": 300000000
+       },
+       {
+        "name": "사단법인 굿피플인터내셔널",
+        "amount": 230000000
+       },
+       {
+        "name": "재단법인 성남문화재단",
+        "amount": 200000000
+       },
+       {
+        "name": "(재)함께일하는재단",
+        "amount": 150000000
+       }
+      ],
+      "sheets": [
+       "2024"
+      ],
+      "fileTotal": 2895375300,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 3080015201,
+     "volunteerOfficial": 310,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "기부실적(2025).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211753"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "봉사활동 실적(2025).hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211753"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 3080015201,
+      "official_total": 3080015201,
+      "count": 387,
+      "first_date": "2025-01-08",
+      "last_date": "2025-12-31",
+      "recipient_count": 170,
+      "top_recipients": [
+       {
+        "name": "사단법인 굿네이버스 인터내셔날",
+        "amount": 659000000
+       },
+       {
+        "name": "사단법인 굿피플인터내셔널",
+        "amount": 230000000
+       },
+       {
+        "name": "(재) 한국에너지재단",
+        "amount": 220000000
+       },
+       {
+        "name": "사회복지법인밀알복지재단",
+        "amount": 178000000
+       },
+       {
+        "name": "수원시청",
+        "amount": 129030000
+       }
+      ],
+      "sheets": [
+       "2025"
+      ],
+      "fileTotal": 3080015201,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0125",
+   "name": "(주)한국가스기술공사",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "산업통상부",
+   "disclosureNo": "2026070903211509",
+   "submissionNo": "2026070910441849",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0125&reportFormRootNo=21502&disclosureNo=2026070903211509",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211509/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 800845555,
+     "volunteerOfficial": 630,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211509"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211509"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 800845555,
+      "official_total": 800845555,
+      "count": 227,
+      "first_date": "2023-01-01",
+      "last_date": "2023-12-28",
+      "recipient_count": 68,
+      "top_recipients": [
+       {
+        "name": "대중소기업농어업협력재단",
+        "amount": 450200000
+       },
+       {
+        "name": "가치플러스사회적협동조합",
+        "amount": 44250930
+       },
+       {
+        "name": "충남대학교",
+        "amount": 20000000
+       },
+       {
+        "name": "기타 단체(미등록 단체)",
+        "amount": 15780000
+       },
+       {
+        "name": "삼척종합사회복지관",
+        "amount": 15000000
+       }
+      ],
+      "sheets": [
+       "2023"
+      ],
+      "fileTotal": 800845555,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 918004123,
+     "volunteerOfficial": 587,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211509"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211509"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 918004123,
+      "official_total": 918004123,
+      "count": 259,
+      "first_date": "2024-01-01",
+      "last_date": "2024-12-31",
+      "recipient_count": 75,
+      "top_recipients": [
+       {
+        "name": "대중소기업농어업협력재단",
+        "amount": 344684000
+       },
+       {
+        "name": "가치플러스사회적협동조합",
+        "amount": 107376948
+       },
+       {
+        "name": "충남대학교",
+        "amount": 40000000
+       },
+       {
+        "name": "재단법인 보령축제관광재단",
+        "amount": 30000000
+       },
+       {
+        "name": "사회복지공동모금회(대전)",
+        "amount": 29088000
+       }
+      ],
+      "sheets": [
+       "2024"
+      ],
+      "fileTotal": 918004123,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 883940421,
+     "volunteerOfficial": 548,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211509"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211509"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1602712032,
+      "official_total": 883940421,
+      "count": 543,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-31",
+      "recipient_count": 99,
+      "top_recipients": [
+       {
+        "name": "기타",
+        "amount": 392088500
+       },
+       {
+        "name": "대중소기업농어업협력재단",
+        "amount": 300400000
+       },
+       {
+        "name": "저소득층",
+        "amount": 142321000
+       },
+       {
+        "name": "기타 단체(미등록 단체)",
+        "amount": 72380870
+       },
+       {
+        "name": "가치플러스사회적협동조합",
+        "amount": 70439111
+       }
+      ],
+      "sheets": [
+       "2025",
+       "Sheet1"
+      ],
+      "fileTotal": 883940421,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0357",
+   "name": "그랜드코리아레저(주)",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "문화체육관광부",
+   "disclosureNo": "2026070903211644",
+   "submissionNo": "2026070810437409",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0357&reportFormRootNo=21502&disclosureNo=2026070903211644",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211644/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 1162568037,
+     "volunteerOfficial": 172,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년_기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211644"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 봉사활동 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211644"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1162568037,
+      "official_total": 1162568037,
+      "count": 12,
+      "first_date": null,
+      "last_date": null,
+      "recipient_count": 12,
+      "top_recipients": [
+       {
+        "name": "GKL사회공헌재단",
+        "amount": 500000000
+       },
+       {
+        "name": "(재)2024강원동계청소년올림픽대회조직위원회",
+        "amount": 200000000
+       },
+       {
+        "name": "한국관광통역안내사협회",
+        "amount": 77500000
+       },
+       {
+        "name": "사회복지공동모금회 부산광역지회",
+        "amount": 70000000
+       },
+       {
+        "name": "한국문화재재단",
+        "amount": 60000000
+       }
+      ],
+      "sheets": [
+       "2023"
+      ],
+      "fileTotal": 1162568037,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 2373128470,
+     "volunteerOfficial": 202,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년_기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211644"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 봉사활동 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211644"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2373128470,
+      "official_total": 2373128470,
+      "count": 15,
+      "first_date": null,
+      "last_date": null,
+      "recipient_count": 14,
+      "top_recipients": [
+       {
+        "name": "GKL사회공헌재단",
+        "amount": 1800000000
+       },
+       {
+        "name": "한국방문의해위원회",
+        "amount": 85000000
+       },
+       {
+        "name": "사회복지공동모금회 부산",
+        "amount": 80000000
+       },
+       {
+        "name": "한국노인인력개발원",
+        "amount": 80000000
+       },
+       {
+        "name": "사단법인 에코유스",
+        "amount": 65000000
+       }
+      ],
+      "sheets": [
+       "2024"
+      ],
+      "fileTotal": 2373128470,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 2233000000,
+     "volunteerOfficial": 206,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년_기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211644"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 봉사활동 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211644"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2233000000,
+      "official_total": 2233000000,
+      "count": 14,
+      "first_date": null,
+      "last_date": null,
+      "recipient_count": 12,
+      "top_recipients": [
+       {
+        "name": "GKL사회공헌재단",
+        "amount": 1380000000
+       },
+       {
+        "name": "국외소재문화유산재단",
+        "amount": 200000000
+       },
+       {
+        "name": "한국방문의해위원회",
+        "amount": 100000000
+       },
+       {
+        "name": "한국노인인력개발원",
+        "amount": 90000000
+       },
+       {
+        "name": "전국재해구호협회",
+        "amount": 80000000
+       }
+      ],
+      "sheets": [
+       "2025"
+      ],
+      "fileTotal": 2233000000,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0121",
+   "name": "제주국제자유도시개발센터",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211637",
+   "submissionNo": "2026070810437519",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0121&reportFormRootNo=21502&disclosureNo=2026070903211637",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211637/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 8488778138,
+     "volunteerOfficial": 22,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023 기부금 내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211637"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 봉사활동 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211637"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 8488778138,
+      "official_total": 8488778138,
+      "count": 326,
+      "first_date": "2023-01-05",
+      "last_date": "2023-12-31",
+      "recipient_count": 245,
+      "top_recipients": [
+       {
+        "name": "제주특별자치도청",
+        "amount": 2450000000
+       },
+       {
+        "name": "세인트존스베리아카데미 제주",
+        "amount": 998400000
+       },
+       {
+        "name": "재단법인 한국노인인력개발원",
+        "amount": 798810000
+       },
+       {
+        "name": "제주특별자치도 마을만들기종합지원센터",
+        "amount": 500000000
+       },
+       {
+        "name": "제주대학교",
+        "amount": 394284000
+       }
+      ],
+      "sheets": [
+       "기부내역(2023년)_편집"
+      ],
+      "fileTotal": 8488778138,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 8622865644,
+     "volunteerOfficial": 23,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024 기부금 내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211637"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 봉사활동 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211637"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 8622865644,
+      "official_total": 8622865644,
+      "count": 89,
+      "first_date": "2024-01-09",
+      "last_date": "2024-12-31",
+      "recipient_count": 58,
+      "top_recipients": [
+       {
+        "name": "제주특별자치도청",
+        "amount": 3000000000
+       },
+       {
+        "name": "제주도농아복지관 등 총54개소",
+        "amount": 1561981550
+       },
+       {
+        "name": "제주4.3연구소 등 총 26개소",
+        "amount": 621460000
+       },
+       {
+        "name": "한국노인인력개발원",
+        "amount": 500000000
+       },
+       {
+        "name": "제주특별자치도 마을만들기종합지원센터",
+        "amount": 500000000
+       }
+      ],
+      "sheets": [
+       "기부내역(2024년)"
+      ],
+      "fileTotal": 8622865644,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 6913354797,
+     "volunteerOfficial": 26,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025 기부금 내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211637"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 봉사활동 실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211637"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 6913354797,
+      "official_total": 6913354797,
+      "count": 74,
+      "first_date": "2025-01-16",
+      "last_date": "2025-12-31",
+      "recipient_count": 54,
+      "top_recipients": [
+       {
+        "name": "제주특별자치도청",
+        "amount": 3000000000
+       },
+       {
+        "name": "한국노인인력개발원",
+        "amount": 1000000000
+       },
+       {
+        "name": "대한적십자사제주특별자치도지사 외 31개소",
+        "amount": 895980000
+       },
+       {
+        "name": "세인트존스베리아카데미 제주",
+        "amount": 300000000
+       },
+       {
+        "name": "제주사회복지공동모금회",
+        "amount": 209971500
+       }
+      ],
+      "sheets": [
+       "기부내역(2025년)"
+      ],
+      "fileTotal": 6913354797,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C1044",
+   "name": "주식회사 에스알",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211566",
+   "submissionNo": "2026070810440290",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C1044&reportFormRootNo=21502&disclosureNo=2026070903211566",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211566/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 170724124,
+     "volunteerOfficial": 100,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 기부 실적(정기공시).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211566"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 사회공헌활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211566"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 170724124,
+      "official_total": 170724124,
+      "count": 51,
+      "first_date": null,
+      "last_date": null,
+      "recipient_count": 28,
+      "top_recipients": [
+       {
+        "name": "사회복지공동모금회 서울특별시지회)",
+        "amount": 43854500
+       },
+       {
+        "name": "수서종합사회복지관",
+        "amount": 14559000
+       },
+       {
+        "name": "강남장애인가족지원센터(사단법인 전국장애인부모연대)",
+        "amount": 12145500
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 10987500
+       },
+       {
+        "name": "부산 동구노인복지회관",
+        "amount": 10500000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 170724124,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 184555600,
+     "volunteerOfficial": 104,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 기부 실적(정기공시).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211566"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 사회공헌활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211566"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 184555600,
+      "official_total": 184555600,
+      "count": 56,
+      "first_date": "2024-01-19",
+      "last_date": "2024-12-19",
+      "recipient_count": 38,
+      "top_recipients": [
+       {
+        "name": "김해시종합사회복지관",
+        "amount": 31371900
+       },
+       {
+        "name": "사랑의 열매",
+        "amount": 24328100
+       },
+       {
+        "name": "한국메이크어위시재단",
+        "amount": 10000000
+       },
+       {
+        "name": "사회복지법인 따뜻한동행",
+        "amount": 10000000
+       },
+       {
+        "name": "수서종합사회복지관",
+        "amount": 9227770
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 184555600,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 105583380,
+     "volunteerOfficial": 95,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 기부 실적(정기공시).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211566"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 사회공헌활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211566"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 105583380,
+      "official_total": 105583380,
+      "count": 39,
+      "first_date": null,
+      "last_date": null,
+      "recipient_count": 26,
+      "top_recipients": [
+       {
+        "name": "사회복지공동모금회\n(경북지체장애인협회 구미시지회)",
+        "amount": 37000000
+       },
+       {
+        "name": "한국메이크어위시",
+        "amount": 10000000
+       },
+       {
+        "name": "사회복지법인 따뜻한동행",
+        "amount": 10000000
+       },
+       {
+        "name": "사회복지법인 장산복지",
+        "amount": 6000000
+       },
+       {
+        "name": "한국사회복지협의회",
+        "amount": 6000000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 105583380,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0061",
+   "name": "주택도시보증공사",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211496",
+   "submissionNo": "2026070910442056",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0061&reportFormRootNo=21502&disclosureNo=2026070903211496",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211496/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 7639000000,
+     "volunteerOfficial": 15,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년도 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211496"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 봉사활동 실적(주택도시보증공사).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211496"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 7639000000,
+      "official_total": 7639000000,
+      "count": 39,
+      "first_date": "2023-05-08",
+      "last_date": "2023-12-29",
+      "recipient_count": 22,
+      "top_recipients": [
+       {
+        "name": "재단법인 주거복지재단",
+        "amount": 1500000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 1168000000
+       },
+       {
+        "name": "사회복지법인 한국사회복지협의회",
+        "amount": 900000000
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 694000000
+       },
+       {
+        "name": "사회복지법인 한국사회복지관협회",
+        "amount": 600000000
+       }
+      ],
+      "sheets": [
+       "2023"
+      ],
+      "fileTotal": 7639000000,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 3507948350,
+     "volunteerOfficial": 14,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년도 기부 실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211496"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 봉사활동 실적(주택도시보증공사).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211496"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 3507948350,
+      "official_total": 3507948350,
+      "count": 36,
+      "first_date": "2024-04-25",
+      "last_date": "2024-12-27",
+      "recipient_count": 21,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 한국사회복지협의회",
+        "amount": 500000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 458700000
+       },
+       {
+        "name": "재단법인 주거복지재단",
+        "amount": 400000000
+       },
+       {
+        "name": "한국사회복지관협회",
+        "amount": 394808350
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 311100000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 3507948350,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 3802636800,
+     "volunteerOfficial": 18,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년도 기부실적.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211496"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 봉사활동 실적(주택도시보증공사).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211496"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 3802636800,
+      "official_total": 3802636800,
+      "count": 40,
+      "first_date": "2025-05-09",
+      "last_date": "2025-12-30",
+      "recipient_count": 26,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 609640000
+       },
+       {
+        "name": "사회복지법인 한국사회복지협의회",
+        "amount": 500000000
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 424000000
+       },
+       {
+        "name": "재단법인 주거복지재단",
+        "amount": 400000000
+       },
+       {
+        "name": "사회복지법인 한국사회복지관협회",
+        "amount": 400000000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 3802636800,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C1364",
+   "name": "한국광해광업공단",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "산업통상부",
+   "disclosureNo": "2026070903211528",
+   "submissionNo": "2026070910441194",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C1364&reportFormRootNo=21502&disclosureNo=2026070903211528",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211528/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 865766340,
+     "volunteerOfficial": 23,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "107",
+      "name": "기부실적(2023).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=107&d=2026070903211528"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "봉사활동 실적(2023).hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211528"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 865766340,
+      "official_total": 865766340,
+      "count": 127,
+      "first_date": "2023-01-17",
+      "last_date": "2023-12-29",
+      "recipient_count": 114,
+      "top_recipients": [
+       {
+        "name": "(상생협력 기금출연) 스마트공장 참여 업체",
+        "amount": 120000000
+       },
+       {
+        "name": "(상생협력 기금출연) 성과공유제 참여 업체",
+        "amount": 69420000
+       },
+       {
+        "name": "한국진폐재해자재가, 한국진폐, 전국진폐 재해자협회 등 추천 194가구",
+        "amount": 43450000
+       },
+       {
+        "name": "(상생협력 기금출연) 혁신파트너십 참여 업체",
+        "amount": 30000000
+       },
+       {
+        "name": "(상생협력 기금출연) r&D사업 참여업체",
+        "amount": 30000000
+       }
+      ],
+      "sheets": [
+       "세부내역"
+      ],
+      "fileTotal": 865766340,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 667399496,
+     "volunteerOfficial": 26,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "기부실적(2024).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211528"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "봉사활동 실적(2024).hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211528"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 667399496,
+      "official_total": 667399496,
+      "count": 156,
+      "first_date": "2024-02-01",
+      "last_date": "2024-12-31",
+      "recipient_count": 129,
+      "top_recipients": [
+       {
+        "name": "에너지 취약계층",
+        "amount": 52885000
+       },
+       {
+        "name": "사회적협동조합 원주협동사회경제네트워크",
+        "amount": 30000000
+       },
+       {
+        "name": "원주카톨릭 종합사회복지관 등 6개 복지기관",
+        "amount": 29212000
+       },
+       {
+        "name": "굿네이버스 강원지역본부",
+        "amount": 22000000
+       },
+       {
+        "name": "사단법인 한국진폐재해자협회",
+        "amount": 20000000
+       }
+      ],
+      "sheets": [
+       "기부실적"
+      ],
+      "fileTotal": 667399496,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 506087784,
+     "volunteerOfficial": 27,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "기부실적(2025).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211528"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "봉사활동 실적(2025).hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211528"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 506087784,
+      "official_total": 506087784,
+      "count": 68,
+      "first_date": "2025-01-21",
+      "last_date": "2026-09-23",
+      "recipient_count": 59,
+      "top_recipients": [
+       {
+        "name": "밥상공동체복지재단(1차), 사단법인전국진폐재해자협회(태백본부 1차, 원주시지부 2차), 태백연탄직매소(8차, 구매대금지급), 한국진폐재해자재가협회(3차), 폐광 및 퇴직근로자협의회(4차), 중앙진폐재활협의회(5차)",
+        "amount": 87696440
+       },
+       {
+        "name": "대천김(6백만원) 등 15개사",
+        "amount": 68000000
+       },
+       {
+        "name": "원주가톨릭종합사회복지관",
+        "amount": 23679510
+       },
+       {
+        "name": "유관 중소기업 근로자",
+        "amount": 23328533
+       },
+       {
+        "name": "강원아동복지센터(12세트),\n에네아의집(27세트),\n어린이재단(30세트)",
+        "amount": 19872000
+       }
+      ],
+      "sheets": [
+       "계획"
+      ],
+      "fileTotal": 506087784,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0185",
+   "name": "한국마사회",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "농림축산식품부",
+   "disclosureNo": "2026070903211530",
+   "submissionNo": "2026070910441145",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0185&reportFormRootNo=21502&disclosureNo=2026070903211530",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211530/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 7486019344,
+     "volunteerOfficial": 350,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211530"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 봉사활동 보고서.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211530"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 7486019344,
+      "official_total": 7486019344,
+      "count": 553,
+      "first_date": "2023-03-15",
+      "last_date": "2023-12-14",
+      "recipient_count": 352,
+      "top_recipients": [
+       {
+        "name": "한국마사회 사회공헌재단",
+        "amount": 3870000000
+       },
+       {
+        "name": "KRA와함께하는농촌희망재단",
+        "amount": 300000000
+       },
+       {
+        "name": "사회복지법인사회복지공동모금회",
+        "amount": 179000000
+       },
+       {
+        "name": "사회복지공동모금회서울지회",
+        "amount": 155623570
+       },
+       {
+        "name": "사회복지공동모금회 경기도지회",
+        "amount": 153938220
+       }
+      ],
+      "sheets": [
+       "2023년"
+      ],
+      "fileTotal": 7486019344,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 7644949204,
+     "volunteerOfficial": 265,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211530"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 봉사활동 보고서.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211530"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 7644949204,
+      "official_total": 7644949204,
+      "count": 551,
+      "first_date": "2024-01-31",
+      "last_date": "2024-12-28",
+      "recipient_count": 349,
+      "top_recipients": [
+       {
+        "name": "한국마사회 사회공헌재단",
+        "amount": 4258051897
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 경기도지회",
+        "amount": 233000000
+       },
+       {
+        "name": "사회복지공동모금회서울지회",
+        "amount": 156000000
+       },
+       {
+        "name": "사회복지공동모금회인천광역시지",
+        "amount": 135846000
+       },
+       {
+        "name": "사회복지법인사회복지공동모금회",
+        "amount": 114903730
+       }
+      ],
+      "sheets": [
+       "2024년"
+      ],
+      "fileTotal": 7644949204,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 8028631597,
+     "volunteerOfficial": 287,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211530"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 봉사활동 보고서.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211530"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 8028631597,
+      "official_total": 8028631597,
+      "count": 558,
+      "first_date": "2025-03-26",
+      "last_date": "2025-12-20",
+      "recipient_count": 368,
+      "top_recipients": [
+       {
+        "name": "한국마사회 사회공헌재단",
+        "amount": 4530000000
+       },
+       {
+        "name": "사회복지공동모금회서울지회",
+        "amount": 196800000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 경기도지회",
+        "amount": 194952000
+       },
+       {
+        "name": "사회복지법인사회복지공동모금회",
+        "amount": 172822996
+       },
+       {
+        "name": "사회복지공동모금회인천광역시지",
+        "amount": 150894700
+       }
+      ],
+      "sheets": [
+       "2025년"
+      ],
+      "fileTotal": 8028631597,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0150",
+   "name": "한국부동산원",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211572",
+   "submissionNo": "2026070810440045",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0150&reportFormRootNo=21502&disclosureNo=2026070903211572",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211572/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 1170256000,
+     "volunteerOfficial": 486,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 기부활동.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211572"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 봉사활동 실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211572"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1170256000,
+      "official_total": 1170256000,
+      "count": 70,
+      "first_date": "2023-01-16",
+      "last_date": "2023-12-29",
+      "recipient_count": 43,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 721000000
+       },
+       {
+        "name": "무한상사 사회적협동조합",
+        "amount": 189000000
+       },
+       {
+        "name": "사회복지법인 굿네이버스",
+        "amount": 40500000
+       },
+       {
+        "name": "사단법인 대구시민재단",
+        "amount": 34000000
+       },
+       {
+        "name": "사회복지법인 대구광역시사회복지협의회",
+        "amount": 29000000
+       }
+      ],
+      "sheets": [
+       "기부실적"
+      ],
+      "fileTotal": 1170256000,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 1399915500,
+     "volunteerOfficial": 485,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 기부활동.xls",
+      "type": "XLS",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211572"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 봉사활동 실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211572"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1399915500,
+      "official_total": 1399915500,
+      "count": 56,
+      "first_date": "2024-03-26",
+      "last_date": "2024-12-30",
+      "recipient_count": 39,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 752000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 대구광역시지회",
+        "amount": 218000000
+       },
+       {
+        "name": "무한상사 사회적협동조합",
+        "amount": 88000000
+       },
+       {
+        "name": "재단법인 해피빈",
+        "amount": 70000000
+       },
+       {
+        "name": "사회복지법인 굿네이버스 대구경북지역본부",
+        "amount": 41269000
+       }
+      ],
+      "sheets": [
+       "기부실적"
+      ],
+      "fileTotal": 1399915500,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 1659176706,
+     "volunteerOfficial": 451,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 기부활동.xls",
+      "type": "XLS",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211572"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 봉사활동 실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211572"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1659176706,
+      "official_total": 1659176706,
+      "count": 99,
+      "first_date": "2025-02-04",
+      "last_date": "2025-12-24",
+      "recipient_count": 74,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 대구사회복지공동모금회",
+        "amount": 686781818
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 352000000
+       },
+       {
+        "name": "무한상사 사회적협동조합",
+        "amount": 128440000
+       },
+       {
+        "name": "재단법인 해피빈",
+        "amount": 70000000
+       },
+       {
+        "name": "사단법인 굿네이버스 인터내셔날",
+        "amount": 60000000
+       }
+      ],
+      "sheets": [
+       "기부실적"
+      ],
+      "fileTotal": 1659176706,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0221",
+   "name": "한국수자원공사",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211688",
+   "submissionNo": "2026070710435355",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0221&reportFormRootNo=21502&disclosureNo=2026070903211688",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211688/doc.html",
+   "submittedDate": "2026년 07월 07일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 2475078477,
+     "volunteerOfficial": 929,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 기부 내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211688"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 보고서.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211688"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2475078477,
+      "official_total": 2475078477,
+      "count": 141,
+      "first_date": "2023-01-13",
+      "last_date": "2023-12-31",
+      "recipient_count": 109,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 593646000
+       },
+       {
+        "name": "사회복지법인 K-water 나눔복지재단",
+        "amount": 536711700
+       },
+       {
+        "name": "재단법인 밴드",
+        "amount": 236000000
+       },
+       {
+        "name": "사단법인 프렌드림",
+        "amount": 231000000
+       },
+       {
+        "name": "사단법인 굿피플인터네셔널",
+        "amount": 200000000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 2475078477,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 1597923130,
+     "volunteerOfficial": 806,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 기부 내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211688"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 보고서.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211688"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1597923130,
+      "official_total": 1597923130,
+      "count": 100,
+      "first_date": "2024-01-31",
+      "last_date": "2024-12-30",
+      "recipient_count": 67,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 케이워터나눔복지재단",
+        "amount": 631256800
+       },
+       {
+        "name": "（사）한국해비타트",
+        "amount": 250000000
+       },
+       {
+        "name": "사단법인 굿피플인터내셔널",
+        "amount": 200000000
+       },
+       {
+        "name": "충남대학교산학협력단",
+        "amount": 80000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 대전광역시지회",
+        "amount": 40000000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 1597923130,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 2418518148,
+     "volunteerOfficial": 811,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 기부 내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211688"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 보고서.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211688"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2418518148,
+      "official_total": 2418518148,
+      "count": 114,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-29",
+      "recipient_count": 55,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 케이워터나눔복지재단",
+        "amount": 397983963
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 335908420
+       },
+       {
+        "name": "사단법인 아시아교류협회",
+        "amount": 318055077
+       },
+       {
+        "name": "사단법인 굿피플인터내셔널",
+        "amount": 250000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 대전광역시지회",
+        "amount": 150000000
+       }
+      ],
+      "sheets": [
+       "2025(최종)"
+      ],
+      "fileTotal": 2418518148,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0248",
+   "name": "한국전력기술주식회사",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211545",
+   "submissionNo": "2026070910440749",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0248&reportFormRootNo=21502&disclosureNo=2026070903211545",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211545/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 562685282,
+     "volunteerOfficial": 41,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "한국전력기술 기부실적(2023).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211545"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "한국전력기술 봉사활동실적(2023).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211545"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 562685282,
+      "official_total": 562685282,
+      "count": 113,
+      "first_date": "2023-01-05",
+      "last_date": "2023-12-29",
+      "recipient_count": 64,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 사회복지공동모금회 경상북도지회",
+        "amount": 87050540
+       },
+       {
+        "name": "경북시민재단",
+        "amount": 70752790
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 50000000
+       },
+       {
+        "name": "경북보건대학교 산학협력단",
+        "amount": 35000000
+       },
+       {
+        "name": "재단법인 김천복지재단",
+        "amount": 31737312
+       }
+      ],
+      "sheets": [
+       "2023년"
+      ],
+      "fileTotal": 562685282,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 836334310,
+     "volunteerOfficial": 42,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "한국전력기술 기부실적(2024).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211545"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "한국전력기술 봉사활동실적(2024).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211545"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 836334310,
+      "official_total": 836334310,
+      "count": 129,
+      "first_date": "2024-02-06",
+      "last_date": "2024-12-30",
+      "recipient_count": 71,
+      "top_recipients": [
+       {
+        "name": "사단법인 경북시민재단",
+        "amount": 113905000
+       },
+       {
+        "name": "무한상사 사회적협동조합",
+        "amount": 96103100
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 80545800
+       },
+       {
+        "name": "재단법인 김천복지재단",
+        "amount": 62300000
+       },
+       {
+        "name": "경북보건대학교 산학협력단",
+        "amount": 35000000
+       }
+      ],
+      "sheets": [
+       "2024년"
+      ],
+      "fileTotal": 836334310,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 1026286570,
+     "volunteerOfficial": 48,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "한국전력기술 기부실적(2025).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211545"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "한국전력기술 봉사활동실적(2025).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211545"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1026286570,
+      "official_total": 1026286570,
+      "count": 103,
+      "first_date": "2025-01-10",
+      "last_date": "2025-12-31",
+      "recipient_count": 76,
+      "top_recipients": [
+       {
+        "name": "전국재해구호협회",
+        "amount": 150000000
+       },
+       {
+        "name": "무한상사 사회적협동조합",
+        "amount": 147754300
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 126213600
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 경상북도지회",
+        "amount": 74539800
+       },
+       {
+        "name": "(사)한국지체장애인협회",
+        "amount": 50000000
+       }
+      ],
+      "sheets": [
+       "2025년"
+      ],
+      "fileTotal": 1026286570,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0257",
+   "name": "한국조폐공사",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "재정경제부",
+   "disclosureNo": "2026070903211626",
+   "submissionNo": "2026070810437780",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0257&reportFormRootNo=21502&disclosureNo=2026070903211626",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211626/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 182808990,
+     "volunteerOfficial": 19,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023 기부 실적.xls",
+      "type": "XLS",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211626"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년도 주요 봉사활동 내역.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211626"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 182808990,
+      "official_total": 182808990,
+      "count": 36,
+      "first_date": "2023-01-17",
+      "last_date": "2023-12-28",
+      "recipient_count": 26,
+      "top_recipients": [
+       {
+        "name": "사단법인 SON축구아카데미",
+        "amount": 50000000
+       },
+       {
+        "name": "유니세프",
+        "amount": 50000000
+       },
+       {
+        "name": "대전광역시육상연맹",
+        "amount": 33000000
+       },
+       {
+        "name": "재단법인 푸르메",
+        "amount": 15000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 9876990
+       }
+      ],
+      "sheets": [
+       "2023"
+      ],
+      "fileTotal": 182808990,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 173773210,
+     "volunteerOfficial": 18,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024 기부 실적.xls",
+      "type": "XLS",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211626"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년도 주요 봉사활동 내역.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211626"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 173773210,
+      "official_total": 173773210,
+      "count": 51,
+      "first_date": "2024-01-18",
+      "last_date": "2024-12-27",
+      "recipient_count": 32,
+      "top_recipients": [
+       {
+        "name": "서울대학교병원",
+        "amount": 50000000
+       },
+       {
+        "name": "대전광역시육상연맹",
+        "amount": 33000000
+       },
+       {
+        "name": "재단법인푸르메",
+        "amount": 15000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 13677720
+       },
+       {
+        "name": "충남대학교발전기금재단",
+        "amount": 9000000
+       }
+      ],
+      "sheets": [
+       "2024"
+      ],
+      "fileTotal": 173773210,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 629452871,
+     "volunteerOfficial": 25,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025 기부 실적.xls",
+      "type": "XLS",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211626"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년도 주요 봉사활동 내역.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211626"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 629452871,
+      "official_total": 629452871,
+      "count": 62,
+      "first_date": "2025-01-16",
+      "last_date": "2025-12-30",
+      "recipient_count": 38,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 521736271
+       },
+       {
+        "name": "대전광역시육상연맹",
+        "amount": 35000000
+       },
+       {
+        "name": "가치플러스 사회적협동조합",
+        "amount": 12000000
+       },
+       {
+        "name": "충남대학교산학협력단",
+        "amount": 7000000
+       },
+       {
+        "name": "부여군청",
+        "amount": 4950000
+       }
+      ],
+      "sheets": [
+       "2025"
+      ],
+      "fileTotal": 629452871,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0268",
+   "name": "한국철도공사",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211675",
+   "submissionNo": "2026070710436010",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0268&reportFormRootNo=21502&disclosureNo=2026070903211675",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211675/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 33526231890,
+     "volunteerOfficial": 3085,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년 기부내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211675"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 사회공헌활동 추진실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211675"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 33526231890,
+      "official_total": 33526231890,
+      "count": 263,
+      "first_date": "2022-09-13",
+      "last_date": "2023-12-27",
+      "recipient_count": 170,
+      "top_recipients": [
+       {
+        "name": "재단법인 홍익회",
+        "amount": 32467740160
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 대전광역시지회",
+        "amount": 177490000
+       },
+       {
+        "name": "서울특별시립 다시서기종합지원센터",
+        "amount": 89561200
+       },
+       {
+        "name": "옹달샘드롭인센터",
+        "amount": 78366400
+       },
+       {
+        "name": "재단법인 희망철도재단",
+        "amount": 73613150
+       }
+      ],
+      "sheets": [
+       "13-2"
+      ],
+      "fileTotal": 33526231890,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 34467884168,
+     "volunteerOfficial": 3395,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년 기부내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211675"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 사회공헌활동 추진실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211675"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 34467884168,
+      "official_total": 34467884168,
+      "count": 255,
+      "first_date": "2024-01-24",
+      "last_date": "2024-12-31",
+      "recipient_count": 163,
+      "top_recipients": [
+       {
+        "name": "(재)홍익회",
+        "amount": 33417920250
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 144086000
+       },
+       {
+        "name": "서울특별시립 다시서기 종합지원",
+        "amount": 103197600
+       },
+       {
+        "name": "옹달샘드롭인센터",
+        "amount": 91731200
+       },
+       {
+        "name": "재단법인 희망철도재단",
+        "amount": 74966120
+       }
+      ],
+      "sheets": [
+       "sheet"
+      ],
+      "fileTotal": 34467884168,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 36272265764,
+     "volunteerOfficial": 3363,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년 기부내역.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211675"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년사회공헌활동 추진실적.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211675"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 36272265764,
+      "official_total": 36272265764,
+      "count": 270,
+      "first_date": "2025-01-17",
+      "last_date": "2025-12-31",
+      "recipient_count": 176,
+      "top_recipients": [
+       {
+        "name": "(재)홍익회",
+        "amount": 35178318000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회 대전광역시지회",
+        "amount": 104960000
+       },
+       {
+        "name": "옹달샘드롭인센터",
+        "amount": 95014400
+       },
+       {
+        "name": "재단법인 희망철도재단",
+        "amount": 77274540
+       },
+       {
+        "name": "부산희망등대종합지원센터",
+        "amount": 71260800
+       }
+      ],
+      "sheets": [
+       "sheet"
+      ],
+      "fileTotal": 36272265764,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0396",
+   "name": "한국토지주택공사",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "국토교통부",
+   "disclosureNo": "2026070903211564",
+   "submissionNo": "2026070910440347",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0396&reportFormRootNo=21502&disclosureNo=2026070903211564",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211564/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 13436941000,
+     "volunteerOfficial": 1010,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "기부실적(2023년).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211564"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "봉사활동실적(2023년).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211564"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 13436941000,
+      "official_total": 13436941000,
+      "count": 240,
+      "first_date": "2023-01-18",
+      "last_date": "2023-12-29",
+      "recipient_count": 147,
+      "top_recipients": [
+       {
+        "name": "사회복지법인아이들과미래재단",
+        "amount": 2150000000
+       },
+       {
+        "name": "사회복지법인 굿네이버스",
+        "amount": 1831800000
+       },
+       {
+        "name": "(사) 한국해비타트",
+        "amount": 1797110000
+       },
+       {
+        "name": "대한근대5종연맹",
+        "amount": 1710525000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 1425534000
+       }
+      ],
+      "sheets": [
+       "2023년도"
+      ],
+      "fileTotal": 13436941000,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 14670677201,
+     "volunteerOfficial": 1001,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "기부실적(2024년).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211564"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "봉사활동실적(2024년).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211564"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 14670677201,
+      "official_total": 14670677201,
+      "count": 319,
+      "first_date": "2024-01-24",
+      "last_date": "2024-12-30",
+      "recipient_count": 170,
+      "top_recipients": [
+       {
+        "name": "(사) 한국해비타트",
+        "amount": 2300000000
+       },
+       {
+        "name": "대한근대5종연맹",
+        "amount": 2190000000
+       },
+       {
+        "name": "사회복지법인아이들과미래재단",
+        "amount": 2150000000
+       },
+       {
+        "name": "사회복지법인 굿네이버스",
+        "amount": 2129470000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 1127949000
+       }
+      ],
+      "sheets": [
+       "2024년도"
+      ],
+      "fileTotal": 14670677201,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 14405085188,
+     "volunteerOfficial": 1106,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "기부실적(2025년).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211564"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "봉사활동실적(2025년).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211564"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 14405085188,
+      "official_total": 14405085188,
+      "count": 428,
+      "first_date": "2025-01-13",
+      "last_date": "2025-12-31",
+      "recipient_count": 251,
+      "top_recipients": [
+       {
+        "name": "(사) 한국해비타트",
+        "amount": 2500000000
+       },
+       {
+        "name": "사회복지법인아이들과미래재단",
+        "amount": 2200000000
+       },
+       {
+        "name": "대한근대5종연맹",
+        "amount": 1768800000
+       },
+       {
+        "name": "전국재해구호협회",
+        "amount": 1121712960
+       },
+       {
+        "name": "(사)굿네이버스 인터내셔날",
+        "amount": 909290000
+       }
+      ],
+      "sheets": [
+       "2025년도"
+      ],
+      "fileTotal": 14405085188,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0306",
+   "name": "한전KDN",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211655",
+   "submissionNo": "2026070810436827",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0306&reportFormRootNo=21502&disclosureNo=2026070903211655",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211655/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 824732700,
+     "volunteerOfficial": 262,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "103",
+      "name": "2023년 기부활동.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211655"
+     },
+     "volunteerFile": {
+      "fileNo": "108",
+      "name": "2023년 봉사실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211655"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 824732700,
+      "official_total": null,
+      "count": 106,
+      "first_date": "2023-01-18",
+      "last_date": "2023-12-28",
+      "recipient_count": 65,
+      "top_recipients": [
+       {
+        "name": "(재)함께일하는재단",
+        "amount": 250000000
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 54460000
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 52003200
+       },
+       {
+        "name": "전국재해구호협회",
+        "amount": 50000000
+       },
+       {
+        "name": "전남대학교산학협력단",
+        "amount": 50000000
+       }
+      ],
+      "sheets": [
+       "2023년"
+      ],
+      "fileTotal": 824732700,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 543462850,
+     "volunteerOfficial": 255,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "104",
+      "name": "2024년 기부활동.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211655"
+     },
+     "volunteerFile": {
+      "fileNo": "109",
+      "name": "2024년 봉사실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211655"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 543462850,
+      "official_total": null,
+      "count": 80,
+      "first_date": "2024-01-10",
+      "last_date": "2024-12-31",
+      "recipient_count": 36,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 105430000
+       },
+       {
+        "name": "사단법인 광주사회적경제연합회",
+        "amount": 60000000
+       },
+       {
+        "name": "전남대학교산학협력단",
+        "amount": 50000000
+       },
+       {
+        "name": "사회복지법인 굿네이버스",
+        "amount": 50000000
+       },
+       {
+        "name": "사단법인 상생나무",
+        "amount": 50000000
+       }
+      ],
+      "sheets": [
+       "2024년"
+      ],
+      "fileTotal": 543462850,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 1756577018,
+     "volunteerOfficial": 314,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "105",
+      "name": "2025년 기부활동.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211655"
+     },
+     "volunteerFile": {
+      "fileNo": "110",
+      "name": "2025년 봉사실적.hwp",
+      "type": "HWP",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211655"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1756577018,
+      "official_total": null,
+      "count": 113,
+      "first_date": "2025-01-03",
+      "last_date": "2025-12-31",
+      "recipient_count": 57,
+      "top_recipients": [
+       {
+        "name": "국방시설본부 전라제주시설단",
+        "amount": 791125810
+       },
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 329343328
+       },
+       {
+        "name": "전국재해구호협회",
+        "amount": 150000000
+       },
+       {
+        "name": "사회복지법인 사회복지공동모금회",
+        "amount": 122999000
+       },
+       {
+        "name": "사단법인 상생나무",
+        "amount": 90000000
+       }
+      ],
+      "sheets": [
+       "2025년"
+      ],
+      "fileTotal": 1756577018,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0305",
+   "name": "한전KPS(주)",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "기후에너지환경부",
+   "disclosureNo": "2026070903211713",
+   "submissionNo": "2026070710434164",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0305&reportFormRootNo=21502&disclosureNo=2026070903211713",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211713/doc.html",
+   "submittedDate": "2026년 07월 09일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 1801496238,
+     "volunteerOfficial": 2490,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023_알리오 공시(기부실적).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211713"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "2023년 사회공헌(한마음운동) 주요활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211713"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 1801496238,
+      "official_total": 1801496238,
+      "count": 849,
+      "first_date": "2023-01-17",
+      "last_date": "2023-12-29",
+      "recipient_count": 223,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 393307218
+       },
+       {
+        "name": "사회복지공동모금회 전라남도지회",
+        "amount": 63090000
+       },
+       {
+        "name": "대한적십자사",
+        "amount": 50000000
+       },
+       {
+        "name": "사회복지공동모금회 충청남도지회",
+        "amount": 40100000
+       },
+       {
+        "name": "굿네이버스",
+        "amount": 34380000
+       }
+      ],
+      "sheets": [
+       "기부실적(2023)"
+      ],
+      "fileTotal": 1801496238,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 2591032542,
+     "volunteerOfficial": 2108,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024_알리오 공시(기부실적).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211713"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "2024년 사회공헌(한마음운동) 주요활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211713"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2591032542,
+      "official_total": 2591032542,
+      "count": 694,
+      "first_date": "2024-01-15",
+      "last_date": "2024-12-30",
+      "recipient_count": 186,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 398164954
+       },
+       {
+        "name": "(사)전라남도사회복지협의회",
+        "amount": 340000000
+       },
+       {
+        "name": "사회복지공동모금회 전라남도지회",
+        "amount": 199500000
+       },
+       {
+        "name": "굿네이버스 광주전남지역본부",
+        "amount": 162000000
+       },
+       {
+        "name": "빛고을장학재단",
+        "amount": 160000000
+       }
+      ],
+      "sheets": [
+       "기부실적(2024)"
+      ],
+      "fileTotal": 2591032542,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 2671264787,
+     "volunteerOfficial": 2174,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025_알리오 공시(기부실적).xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211713"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "2025년 사회공헌(한마음운동) 주요활동.pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211713"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 2671264787,
+      "official_total": 2671264787,
+      "count": 767,
+      "first_date": "2025-01-14",
+      "last_date": "2025-12-30",
+      "recipient_count": 192,
+      "top_recipients": [
+       {
+        "name": "사회복지법인 어린이재단",
+        "amount": 483802860
+       },
+       {
+        "name": "사회복지공동모금회 전라남도지회",
+        "amount": 394600000
+       },
+       {
+        "name": "(사)전라남도사회복지협의회",
+        "amount": 300000000
+       },
+       {
+        "name": "전국재해구호협회",
+        "amount": 100000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 71088280
+       }
+      ],
+      "sheets": [
+       "기부실적(2025)"
+      ],
+      "fileTotal": 2671264787,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  },
+  {
+   "apbaId": "C0533",
+   "name": "해양환경공단",
+   "typeRaw": "공기업(준시장형)",
+   "type": "준시장형 공기업",
+   "typeShort": "준시장형",
+   "ministry": "해양수산부",
+   "disclosureNo": "2026070903211647",
+   "submissionNo": "2026070810437160",
+   "critYyyy": "2026",
+   "critQuar": "2",
+   "quartNa": "2분기",
+   "hasDisclosure": true,
+   "alioPageUrl": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0533&reportFormRootNo=21502&disclosureNo=2026070903211647",
+   "attachmentCount": 10,
+   "docUrl": "https://www.alio.go.kr/upload/disclosure/2026/07/09/2026070903211647/doc.html",
+   "submittedDate": "2026년 07월 08일",
+   "asOfDate": "2025년 12월 31일",
+   "years": {
+    "2023": {
+     "year": 2023,
+     "donationOfficial": 95062482,
+     "volunteerOfficial": 235,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "108",
+      "name": "2023년도 기부금 리스트.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=108&d=2026070903211647"
+     },
+     "volunteerFile": {
+      "fileNo": "103",
+      "name": "봉사활동(2023).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=103&d=2026070903211647"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 95062482,
+      "official_total": 95062482,
+      "count": 38,
+      "first_date": "2023-01-18",
+      "last_date": "2023-12-21",
+      "recipient_count": 24,
+      "top_recipients": [
+       {
+        "name": "한국해양재단",
+        "amount": 50000000
+       },
+       {
+        "name": "전국재해구호협회",
+        "amount": 20000000
+       },
+       {
+        "name": "마라보호작업장",
+        "amount": 4000000
+       },
+       {
+        "name": "국가보훈부",
+        "amount": 3000000
+       },
+       {
+        "name": "밥상공동체복지재단",
+        "amount": 2650000
+       }
+      ],
+      "sheets": [
+       "2023년 기부금 내역"
+      ],
+      "fileTotal": 95062482,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2024": {
+     "year": 2024,
+     "donationOfficial": 100150000,
+     "volunteerOfficial": 195,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "109",
+      "name": "2024년도 기부금 리스트.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=109&d=2026070903211647"
+     },
+     "volunteerFile": {
+      "fileNo": "104",
+      "name": "봉사활동(2024).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=104&d=2026070903211647"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 100150000,
+      "official_total": 100150000,
+      "count": 35,
+      "first_date": "2024-01-31",
+      "last_date": "2024-12-27",
+      "recipient_count": 22,
+      "top_recipients": [
+       {
+        "name": "한국해양재단",
+        "amount": 65000000
+       },
+       {
+        "name": "사단법인 한국해양소년단연맹",
+        "amount": 12000000
+       },
+       {
+        "name": "마라보호작업장",
+        "amount": 4000000
+       },
+       {
+        "name": "국가보훈부",
+        "amount": 3000000
+       },
+       {
+        "name": "사회복지법인 밥상공동체복지재단",
+        "amount": 2700000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 100150000,
+      "matchOfficial": true,
+      "note": null
+     }
+    },
+    "2025": {
+     "year": 2025,
+     "donationOfficial": 178782600,
+     "volunteerOfficial": 217,
+     "volunteerLabel": "봉사활동 횟수",
+     "fileCount": 2,
+     "donationFile": {
+      "fileNo": "110",
+      "name": "2025년도 기부금 리스트.xlsx",
+      "type": "XLSX",
+      "url": "https://www.alio.go.kr/download/file.json?f=110&d=2026070903211647"
+     },
+     "volunteerFile": {
+      "fileNo": "105",
+      "name": "봉사활동(2025).pdf",
+      "type": "PDF",
+      "url": "https://www.alio.go.kr/download/file.json?f=105&d=2026070903211647"
+     },
+     "otherFiles": [],
+     "parsed": {
+      "computed_total": 178782600,
+      "official_total": 178782600,
+      "count": 37,
+      "first_date": "2025-01-20",
+      "last_date": "2025-12-30",
+      "recipient_count": 26,
+      "top_recipients": [
+       {
+        "name": "한국해양재단",
+        "amount": 145000000
+       },
+       {
+        "name": "한국해양소년단연맹",
+        "amount": 10000000
+       },
+       {
+        "name": "마라복지센터(마라보호작업장)",
+        "amount": 4000000
+       },
+       {
+        "name": "국가보훈부",
+        "amount": 3000000
+       },
+       {
+        "name": "사회복지공동모금회",
+        "amount": 1995000
+       }
+      ],
+      "sheets": [
+       "Sheet1"
+      ],
+      "fileTotal": 178782600,
+      "matchOfficial": true,
+      "note": null
+     }
+    }
+   }
+  }
+ ]
+}
