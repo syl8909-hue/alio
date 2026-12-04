@@ -240,7 +240,7 @@
 
     $('r-stat-count').textContent = group(stats.recipientCount) + '곳';
     $('r-stat-count-sub').textContent = '개별 기부행 ' + group(stats.rowCount) + '건에서 집계 · 표기 통합 ' +
-      group((stats.merges || []).length) + '건 이상';
+      group(stats.multiRawRecipientCount || 0) + '곳';
 
     $('r-stat-top1').textContent = top ? top.name : '–';
     $('r-stat-top1-sub').textContent = top

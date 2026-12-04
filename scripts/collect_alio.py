@@ -523,7 +523,7 @@ def summarize_details(details, official_hint=None, subtotal=None):
 # --------------------------------------------------------------------------- #
 # 기부처 표기 통일
 # --------------------------------------------------------------------------- #
-LEGAL_PREFIX_RE = re.compile(r"^\((?:재|사|주|유|학|의|복|사단|재단|법인)\)")
+LEGAL_PREFIX_RE = re.compile(r"^\((?:재|사|주|유|학|의|복|사단법인|재단법인|법인|사단|재단)\)")
 LEGAL_PREFIXES = ("재단법인", "사단법인", "사회복지법인", "학교법인", "의료법인",
                   "비영리법인", "주식회사", "유한책임회사", "유한회사", "법인")
 
@@ -538,6 +538,7 @@ ALIAS_RULES = [
     (r"월드비전", "월드비전"),
     (r"굿네이버스", "굿네이버스"),
     (r"기아대책", "한국국제기아대책기구"),
+    (r"굿피플인터(?:내|네)셔널", "굿피플인터내셔널"),
     (r"해비타트", "한국해비타트"),
     (r"밀알복지", "밀알복지재단"),
     (r"재해구호협회|희망브리지", "희망브리지 전국재해구호협회"),
@@ -568,7 +569,7 @@ def clean_recipient(raw):
                 break
     # 충청남도청 → 충청남도, 인천광역시 연수구청 → 인천광역시연수구
     # (중구청처럼 짧은 이름은 지역 구분이 사라지므로 그대로 둔다)
-    if len(s) >= 5:
+    if len(s) >= 4:
         s = re.sub(r"(특별자치도|특별자치시|광역시|특별시|도|시|군|구)청$", r"\1", s)
     return s.strip(" .·-_,;:/")
 
@@ -607,10 +608,10 @@ CATEGORY_KEYWORDS = [
                "백혈병어린이"]),
     ("edu", ["장학", "교육", "학교", "대학", "학술", "인재", "멘토", "도서", "독서",
              "장학회", "진로", "과학", "공부", "아카데미", "에너지공과", "산학"]),
-    ("local", ["지역", "마을", "공동체", "문화", "예술", "체육", "스포츠", "연맹",
+    ("local", ["지역", "마을", "문화", "예술", "체육", "스포츠", "연맹",
                "환경", "기후", "숲", "생태", "녹색", "도시", "관광", "축제", "전통",
-               "유산", "농어촌", "농어업", "상생", "사회적경제", "협동조합", "봉사",
-               "테크노파크", "창조경제", "커뮤니티", "메세나"]),
+               "유산", "농어촌", "농어업", "상생", "사회적경제", "사회경제", "협동조합",
+               "봉사", "테크노파크", "창조경제", "커뮤니티", "메세나"]),
     ("welfare", ["복지", "모금회", "사랑의열매", "장애", "노인", "어르신", "독거",
                  "취약", "소외", "나눔", "자활", "쉼터", "보호", "요양", "복지관",
                  "급식", "푸드", "밥상", "한부모", "다문화", "이주", "노숙", "생계",
@@ -637,7 +638,9 @@ def classify_category(canonical, raw_names=None):
         for name in raw_names:
             if any(w in name for w in words):
                 return key
-    if LOCAL_GOV_RE.search(canonical) or canonical.endswith(("도", "시", "군", "구")):
+    if (LOCAL_GOV_RE.search(canonical)
+            or canonical.endswith(("도", "시", "군", "구"))
+            or re.search(r"(도|시|군|구)청$", canonical)):
         return "local"
     return "etc"
 
@@ -737,6 +740,7 @@ def build_recipient_stats(insts, store, years):
         "coveragePct": round(amount_named / amount_total * 100, 2) if amount_total else 0,
         "recipientCount": len(items),
         "multiCorpRecipientCount": sum(1 for r in items if r["corpCount"] > 1),
+        "multiRawRecipientCount": sum(1 for r in items if len(r["raws"]) > 1),
         "top10Amount": top10,
         "top10Share": round(top10 / amount_named * 100, 2) if amount_named else 0,
         "categories": categories,

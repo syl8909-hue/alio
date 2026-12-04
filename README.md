@@ -20,7 +20,7 @@ alio-social-tracker/
 ├── data/
 │   ├── social_data.json           # 앱이 읽는 구조화 데이터 (기부처 통합 통계 포함)
 │   ├── alio_social_public_corp_3yr.csv  # 기관×연도 90행 CSV (UTF-8 BOM)
-│   └── alio_recipients_3yr.csv    # 기부처 통합 통계 5,008행 CSV (UTF-8 BOM)
+│   └── alio_recipients_3yr.csv    # 기부처 통합 통계 5,004행 CSV (UTF-8 BOM)
 ├── scripts/collect_alio.py        # 수집·파싱·기부처 집계 (로그인 불필요)
 ├── scripts/github-actions-collect.yml  # GitHub Actions 워크플로 정의(수동 배치용)
 ├── requirements.txt
@@ -114,7 +114,7 @@ CSV는 `기관 1개 × 연도 1개 = 1행` (30 × 3 = 90행 + 헤더)입니다.
 "recipientStats": {
   "rowCount": 20204, "rowsWithRecipient": 20204,
   "attributedAmount": 592317425469, "coveragePct": 100.0,
-  "recipientCount": 5008, "multiCorpRecipientCount": 684,
+  "recipientCount": 5004, "multiCorpRecipientCount": 684, "multiRawRecipientCount": 458,
   "top10Amount": 325581169842, "top10Share": 54.97,
   "categories": [{ "key": "welfare", "label": "사회복지·취약계층", "amount": 120362468931, "share": 20.32, ... }],
   "merges": [{ "canonical": "사회복지공동모금회(사랑의열매)", "variants": [{ "name": "사회복지공동모금회", "amount": 10329004610, "count": 781 }] }],
