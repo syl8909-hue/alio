@@ -3,7 +3,7 @@
 """
 ALIO(공공기관 경영정보 공개시스템) '24. 사회공헌 활동' 수집기
 ================================================================
-공기업군(시장형 공기업 + 준시장형 공기업)의 최근 3개년(2023·2024·2025)
+공기업군(시장형 공기업 + 준시장형 공기업)의 최근 5개년(2021~2025)
 사회공헌 활동 공시를 수집한다.
 
 수집 경로(로그인 없이 접근 가능한 ALIO 내부 JSON/HTML 엔드포인트)
@@ -29,13 +29,13 @@ ALIO(공공기관 경영정보 공개시스템) '24. 사회공헌 활동' 수집
 출력
 ----
 - data/social_data.json                 : 앱이 읽는 구조화 데이터(+ 기부처 통합 통계)
-- data/alio_social_public_corp_3yr.csv  : UTF-8 BOM CSV (엑셀에서 바로 열림)
-- data/alio_recipients_3yr.csv          : 기부처 통합 통계 CSV (UTF-8 BOM)
+- data/alio_social_public_corp_5yr.csv  : UTF-8 BOM CSV (엑셀에서 바로 열림)
+- data/alio_recipients_5yr.csv          : 기부처 통합 통계 CSV (UTF-8 BOM)
 
 기부처 통합 통계
 ----------------
-90건의 기부내역 엑셀에서 개별 기부처 행을 모두 모아, 표기 변형(모금회·사랑의 열매·지회,
-적십자사·지사, 어린이재단·초록우산 등)을 대표 기부처로 묶어 3년 누적 금액·연도별 금액·
+150건의 기부내역 엑셀에서 개별 기부처 행을 모두 모아, 표기 변형(모금회·사랑의 열매·지회,
+적십자사·지사, 어린이재단·초록우산 등)을 대표 기부처로 묶어 5년 누적 금액·연도별 금액·
 건수·기부한 공기업 수·공기업별 내역을 집계한다. 기부 분야는 기부처 이름의 키워드로
 자동 분류한 참고값이다.
 
@@ -74,7 +74,7 @@ LOG = logging.getLogger("alio")
 BASE = "https://www.alio.go.kr"
 REPORT_FORM_ROOT_NO = "21502"          # 24. 사회공헌 활동
 REPORT_NAME = "24. 사회공헌 활동"
-TARGET_YEARS = [2023, 2024, 2025]
+TARGET_YEARS = [2021, 2022, 2023, 2024, 2025]
 CORP_TYPES = ("공기업(시장형)", "공기업(준시장형)")
 TYPE_LABEL = {"공기업(시장형)": "시장형 공기업", "공기업(준시장형)": "준시장형 공기업"}
 
@@ -323,7 +323,7 @@ def _rows_xlrd(blob):
         yield sh.name, rows
 
 
-def _date_str(value):
+def _date_str(value, default_year=None):
     if isinstance(value, dt.datetime):
         return value.date().isoformat()
     if isinstance(value, dt.date):
@@ -334,6 +334,11 @@ def _date_str(value):
     m = re.match(r"^(\d{4})[.\-/년]\s*(\d{1,2})[.\-/월]\s*(\d{1,2})", s)
     if m:
         return "%04d-%02d-%02d" % (int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    # '1월18일', '1. 18' 처럼 연도가 없는 표기 → 해당 공시 연도로 채운다.
+    if default_year:
+        m = re.match(r"^(\d{1,2})\s*[.\-/월]\s*(\d{1,2})\s*일?$", s)
+        if m:
+            return "%04d-%02d-%02d" % (int(default_year), int(m.group(1)), int(m.group(2)))
     return None
 
 
@@ -360,7 +365,7 @@ def _find_header(rows):
     return None
 
 
-def _collect_sheet(rows, header):
+def _collect_sheet(rows, header, default_year=None):
     """헤더 이후 행을 상세/합계로 나눠 수집"""
     hi, amt_col, date_col, rec_col = header
     details = []
@@ -382,7 +387,7 @@ def _collect_sheet(rows, header):
         amount = to_int(row[amt_col])
         if amount is None:
             continue
-        date = _date_str(row[date_col]) if (date_col is not None and date_col < len(row)) else None
+        date = _date_str(row[date_col], default_year) if (date_col is not None and date_col < len(row)) else None
         recipient = None
         if rec_col is not None and rec_col < len(row) and row[rec_col] not in (None, ""):
             recipient = str(row[rec_col]).strip()
@@ -390,14 +395,14 @@ def _collect_sheet(rows, header):
     return details, subtotal
 
 
-def _sheet_candidates(sheets):
+def _sheet_candidates(sheets, default_year=None):
     """워크시트별로 헤더·상세행을 뽑아 후보 목록을 만든다."""
     out = []
     for sheet_name, rows in sheets:
         header = _find_header(rows)
         if not header:
             continue
-        details, subtotal = _collect_sheet(rows, header)
+        details, subtotal = _collect_sheet(rows, header, default_year)
         # 날짜도 수령인도 없는 행은 라벨 없는 합계/총액 행으로 보고 개별 기부에서 제외한다.
         details = [d for d in details if d.get("date") or d.get("recipient")]
         if not details and subtotal is None:
@@ -447,7 +452,7 @@ def _pick_sheet_group(candidates, official_hint=None):
     return best
 
 
-def parse_donation_workbook(blob, ext, official_hint=None):
+def parse_donation_workbook(blob, ext, official_hint=None, default_year=None):
     """
     기부 상세 엑셀을 파싱해 요약 dict 반환. 실패 시 None.
 
@@ -461,7 +466,7 @@ def parse_donation_workbook(blob, ext, official_hint=None):
         LOG.warning("    ! 엑셀 열기 실패(%s): %s", ext, exc)
         return None
 
-    candidates = _sheet_candidates(sheets)
+    candidates = _sheet_candidates(sheets, default_year)
     if not candidates:
         return None
 
@@ -681,15 +686,18 @@ def build_recipient_stats(insts, store, years):
                 key = canonical_recipient(raw)
                 b = rec.get(key)
                 if b is None:
-                    b = rec[key] = {"years": [0, 0, 0], "amount": 0, "count": 0,
-                                    "corps": {}, "raws": {}}
+                    b = rec[key] = {"years": [0] * len(years), "counts": [0] * len(years),
+                                    "amount": 0, "count": 0, "corps": {}, "raws": {}}
                 b["years"][yi] += amount
+                b["counts"][yi] += 1
                 b["amount"] += amount
                 b["count"] += 1
                 cb = b["corps"].get(corp)
                 if cb is None:
-                    cb = b["corps"][corp] = {"years": [0, 0, 0], "count": 0}
+                    cb = b["corps"][corp] = {"years": [0] * len(years),
+                                             "counts": [0] * len(years), "count": 0}
                 cb["years"][yi] += amount
+                cb["counts"][yi] += 1
                 cb["count"] += 1
                 rb = b["raws"].get(raw)
                 if rb is None:
@@ -702,12 +710,13 @@ def build_recipient_stats(insts, store, years):
         raws = [{"name": n, "amount": v["amount"], "count": v["count"]}
                 for n, v in sorted(b["raws"].items(), key=lambda kv: (-kv[1]["amount"], kv[0]))]
         cat = classify_category(name, [r["name"] for r in raws])
-        corps = [{"corp": c, "years": v["years"], "count": v["count"]}
+        corps = [{"corp": c, "years": v["years"], "counts": v["counts"], "count": v["count"]}
                  for c, v in sorted(b["corps"].items(),
                                     key=lambda kv: (-sum(kv[1]["years"]), kv[0]))]
         items.append({
             "name": name, "cat": cat,
-            "years": b["years"], "amount": b["amount"], "count": b["count"],
+            "years": b["years"], "counts": b["counts"],
+            "amount": b["amount"], "count": b["count"],
             "corpCount": len(corps), "corps": corps, "raws": raws,
         })
 
@@ -911,7 +920,7 @@ def process_institution(organ, do_parse=True):
                 details = _load_cached_details(apba_id, year)
                 if details is None:
                     blob = http("GET", file_url(donation_f, disclosure_no)).content
-                    parsed_raw = parse_donation_workbook(blob, donation_f["ext"], y["donationOfficial"])
+                    parsed_raw = parse_donation_workbook(blob, donation_f["ext"], y["donationOfficial"], year)
                     sleep()
                     details = (parsed_raw or {}).get("details") or []
                     _save_cached_details(apba_id, year, donation_f["name"], details)
@@ -975,7 +984,7 @@ def build_summary(insts, years):
         ("quasiMarketTypeCount", by_type.get("준시장형 공기업", 0)),
         ("institutionsWithDisclosure", sum(1 for i in insts if i["hasDisclosure"])),
         ("institutionsWithParsedData", sum(1 for i in insts if any(y["parsed"] for y in i["years"].values()))),
-        ("grandDonationTotal3yr", grand),
+        ("grandDonationTotal", grand),
         ("perYear", per_year),
     ])
 
@@ -1019,17 +1028,18 @@ def write_csv(insts, years, path):
 # --------------------------------------------------------------------------- #
 # 기부처 통계 CSV
 # --------------------------------------------------------------------------- #
-RECIPIENT_CSV_HEADER = [
-    "순위", "대표기부처", "분야", "2023년(원)", "2024년(원)", "2025년(원)",
-    "3년합계(원)", "기부건수", "기부공기업수", "공기업별내역", "원본표기",
-]
+def recipient_csv_header(years):
+    return (["순위", "대표기부처", "분야"] +
+            ["%d년(원)" % y for y in years] +
+            ["%d년합계(원)" % len(years), "기부건수", "기부공기업수",
+             "공기업별내역", "원본표기"])
 
 
 def write_recipient_csv(stats, years, path):
     corps = stats.get("corpNames") or []
     with open(path, "w", encoding="utf-8-sig", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(RECIPIENT_CSV_HEADER)
+        w.writerow(recipient_csv_header(years))
         for idx, r in enumerate(stats.get("recipients") or [], 1):
             detail = " | ".join(
                 "%s %s" % (c["corp"], " / ".join(
@@ -1040,8 +1050,8 @@ def write_recipient_csv(stats, years, path):
                 for v in r["raws"])
             w.writerow([
                 idx, r["name"], CATEGORY_LABELS.get(r["cat"], r["cat"]),
-                r["years"][0], r["years"][1], r["years"][2], r["amount"],
-                r["count"], r["corpCount"], detail, raws,
+            ] + list(r["years"]) + [
+                r["amount"], r["count"], r["corpCount"], detail, raws,
             ])
 
 
@@ -1050,7 +1060,7 @@ def write_recipient_csv(stats, years, path):
 # --------------------------------------------------------------------------- #
 def main(argv=None):
     logging.basicConfig(level=logging.INFO, format="%(message)s")
-    ap = argparse.ArgumentParser(description="ALIO 공기업 사회공헌 3개년 수집")
+    ap = argparse.ArgumentParser(description="ALIO 공기업 사회공헌 5개년 수집")
     ap.add_argument("--limit", type=int, default=0, help="앞 N개 기관만 수집 (테스트용)")
     ap.add_argument("--no-parse", action="store_true", help="첨부파일 다운로드/파싱 생략")
     ap.add_argument("--refresh", action="store_true", help="상세행 캐시를 무시하고 다시 내려받기")
@@ -1123,10 +1133,10 @@ def main(argv=None):
     with open(json_path, "w", encoding="utf-8") as fh:
         json.dump(payload, fh, ensure_ascii=False, separators=(",", ":"))
 
-    csv_path = os.path.join(args.out_dir, "alio_social_public_corp_3yr.csv")
+    csv_path = os.path.join(args.out_dir, "alio_social_public_corp_5yr.csv")
     write_csv(insts, TARGET_YEARS, csv_path)
 
-    recip_csv_path = os.path.join(args.out_dir, "alio_recipients_3yr.csv")
+    recip_csv_path = os.path.join(args.out_dir, "alio_recipients_5yr.csv")
     write_recipient_csv(recipient_stats, TARGET_YEARS, recip_csv_path)
 
     LOG.info("")
