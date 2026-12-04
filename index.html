@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="ALIO 공시 '24. 사회공헌 활동' 기준, 공기업(시장형·준시장형) 30개사의 2023·2024·2025년 기부금액과 봉사활동 실적을 한눈에 비교합니다.">
+<meta name="description" content="ALIO 공시 '24. 사회공헌 활동' 기준, 공기업(시장형·준시장형) 30개사의 2023·2024·2025년 기부금액과 봉사활동 실적, 그리고 5,000여 개 기부처 통합 통계를 한눈에 비교합니다.">
 <meta name="theme-color" content="#0f172a">
 <title>공기업 사회공헌 3개년 비교 · ALIO</title>
 <link rel="stylesheet" href="styles.css">
@@ -16,7 +16,7 @@
     <div class="hero-top">
       <p class="eyebrow">ALIO 공공기관 경영정보 공개시스템 · 24. 사회공헌 활동</p>
       <h1>공기업 사회공헌 <span>3개년 비교</span></h1>
-      <p class="lede">시장형·준시장형 공기업 <strong id="hero-count">30</strong>개사의 <strong>2023 · 2024 · 2025</strong>년 기부금액과 봉사활동 실적을 공시 원문 그대로 비교합니다.</p>
+      <p class="lede">시장형·준시장형 공기업 <strong id="hero-count">30</strong>개사의 <strong>2023 · 2024 · 2025</strong>년 기부금액과 봉사활동 실적, 그리고 기부내역 엑셀의 개별 기부처를 모은 <strong>통합 통계</strong>를 공시 원문 그대로 보여줍니다.</p>
     </div>
     <div class="hero-actions">
       <a class="btn btn-primary" id="csv-btn" href="./data/alio_social_public_corp_3yr.csv" download>
@@ -28,81 +28,168 @@
     </div>
   </header>
 
-  <section class="cards" aria-label="요약">
-    <article class="stat">
-      <p class="stat-label">대상 공기업</p>
-      <p class="stat-value" id="stat-inst">–</p>
-      <p class="stat-sub" id="stat-inst-sub">시장형 – · 준시장형 –</p>
-    </article>
-    <article class="stat">
-      <p class="stat-label">3개년 기부금액 합계</p>
-      <p class="stat-value" id="stat-total">–</p>
-      <p class="stat-sub" id="stat-total-sub">2023–2025 공시 금액</p>
-    </article>
-    <article class="stat">
-      <p class="stat-label">공시 수집</p>
-      <p class="stat-value" id="stat-covered">–</p>
-      <p class="stat-sub" id="stat-covered-sub">기관 × 연도</p>
-    </article>
-    <article class="stat">
-      <p class="stat-label">기부내역 엑셀 파싱</p>
-      <p class="stat-value" id="stat-parsed">–</p>
-      <p class="stat-sub" id="stat-parsed-sub">건수·기부처 상세</p>
-    </article>
+  <nav class="tabs" role="tablist" aria-label="보기 선택">
+    <button class="tab is-on" id="tab-inst" data-tab="inst" type="button" role="tab" aria-selected="true" aria-controls="view-inst">기관별 현황</button>
+    <button class="tab" id="tab-recipients" data-tab="recipients" type="button" role="tab" aria-selected="false" aria-controls="view-recipients">주요 기부처 통계</button>
+  </nav>
+
+  <!-- ============================ 기관별 현황 ============================ -->
+  <section id="view-inst" class="view" role="tabpanel" aria-labelledby="tab-inst">
+
+    <section class="cards" aria-label="요약">
+      <article class="stat">
+        <p class="stat-label">대상 공기업</p>
+        <p class="stat-value" id="stat-inst">–</p>
+        <p class="stat-sub" id="stat-inst-sub">시장형 – · 준시장형 –</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">3개년 기부금액 합계</p>
+        <p class="stat-value" id="stat-total">–</p>
+        <p class="stat-sub" id="stat-total-sub">2023–2025 공시 금액</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">공시 수집</p>
+        <p class="stat-value" id="stat-covered">–</p>
+        <p class="stat-sub" id="stat-covered-sub">기관 × 연도</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">기부내역 엑셀 파싱</p>
+        <p class="stat-value" id="stat-parsed">–</p>
+        <p class="stat-sub" id="stat-parsed-sub">건수·기부처 상세</p>
+      </article>
+    </section>
+
+    <section class="panel" aria-label="연도별 추이">
+      <div class="panel-head">
+        <h2>연도별 기부금액 추이</h2>
+        <p class="panel-sub" id="trend-sub">단위: 억원</p>
+      </div>
+      <div class="trend" id="trend"></div>
+    </section>
+
+    <section class="controls" aria-label="검색과 필터">
+      <div class="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="q" type="search" placeholder="기관명 또는 주무부처 검색" autocomplete="off" aria-label="기관명 검색">
+      </div>
+      <div class="chips" id="type-chips" role="group" aria-label="기관 유형">
+        <button class="chip is-on" data-type="전체" type="button">전체</button>
+        <button class="chip" data-type="시장형" type="button">시장형</button>
+        <button class="chip" data-type="준시장형" type="button">준시장형</button>
+      </div>
+      <div class="chips" id="year-chips" role="group" aria-label="연도">
+        <button class="chip" data-year="2025" type="button">2025</button>
+        <button class="chip" data-year="2024" type="button">2024</button>
+        <button class="chip" data-year="2023" type="button">2023</button>
+        <button class="chip is-on" data-year="all" type="button">3년 비교</button>
+      </div>
+      <div class="sort-wrap">
+        <label for="sort" class="sr-only">정렬</label>
+        <select id="sort">
+          <option value="amount-desc">기부금액 높은순</option>
+          <option value="amount-asc">기부금액 낮은순</option>
+          <option value="growth-desc">증감률 높은순</option>
+          <option value="name">기관명 가나다순</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="meta-line">
+      <p id="result-count">–</p>
+      <p id="disclosure-line" class="muted">–</p>
+    </div>
+
+    <main>
+      <div id="table-wrap" class="table-wrap">
+        <table id="tbl">
+          <thead id="tbl-head"></thead>
+          <tbody id="tbl-body"></tbody>
+        </table>
+      </div>
+      <div id="card-list" class="card-list"></div>
+      <p id="empty" class="empty" hidden>조건에 맞는 기관이 없습니다.</p>
+      <p id="loading" class="empty">데이터를 불러오는 중…</p>
+      <p id="error" class="empty error" hidden></p>
+    </main>
   </section>
 
-  <section class="panel" aria-label="연도별 추이">
-    <div class="panel-head">
-      <h2>연도별 기부금액 추이</h2>
-      <p class="panel-sub" id="trend-sub">단위: 억원</p>
-    </div>
-    <div class="trend" id="trend"></div>
-  </section>
+  <!-- ========================== 주요 기부처 통계 ========================== -->
+  <section id="view-recipients" class="view" role="tabpanel" aria-labelledby="tab-recipients" hidden>
 
-  <section class="controls" aria-label="검색과 필터">
-    <div class="search">
-      <span class="search-icon" aria-hidden="true">⌕</span>
-      <input id="q" type="search" placeholder="기관명 또는 주무부처 검색" autocomplete="off" aria-label="기관명 검색">
-    </div>
-    <div class="chips" id="type-chips" role="group" aria-label="기관 유형">
-      <button class="chip is-on" data-type="전체" type="button">전체</button>
-      <button class="chip" data-type="시장형" type="button">시장형</button>
-      <button class="chip" data-type="준시장형" type="button">준시장형</button>
-    </div>
-    <div class="chips" id="year-chips" role="group" aria-label="연도">
-      <button class="chip" data-year="2025" type="button">2025</button>
-      <button class="chip" data-year="2024" type="button">2024</button>
-      <button class="chip" data-year="2023" type="button">2023</button>
-      <button class="chip is-on" data-year="all" type="button">3년 비교</button>
-    </div>
-    <div class="sort-wrap">
-      <label for="sort" class="sr-only">정렬</label>
-      <select id="sort">
-        <option value="amount-desc">기부금액 높은순</option>
-        <option value="amount-asc">기부금액 낮은순</option>
-        <option value="growth-desc">증감률 높은순</option>
-        <option value="name">기관명 가나다순</option>
-      </select>
-    </div>
-  </section>
+    <section class="cards" aria-label="기부처 요약">
+      <article class="stat">
+        <p class="stat-label">집계 기부처</p>
+        <p class="stat-value" id="r-stat-count">–</p>
+        <p class="stat-sub" id="r-stat-count-sub">–</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">1위 기부처 (3년 누적)</p>
+        <p class="stat-value small" id="r-stat-top1">–</p>
+        <p class="stat-sub" id="r-stat-top1-sub">–</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">상위 10개 집중도</p>
+        <p class="stat-value" id="r-stat-conc">–</p>
+        <p class="stat-sub" id="r-stat-conc-sub">–</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">기부처 귀속 금액</p>
+        <p class="stat-value" id="r-stat-amount">–</p>
+        <p class="stat-sub" id="r-stat-amount-sub">–</p>
+      </article>
+    </section>
 
-  <div class="meta-line">
-    <p id="result-count">–</p>
-    <p id="disclosure-line" class="muted">–</p>
-  </div>
+    <section class="panel" aria-label="분야별 비중">
+      <div class="panel-head">
+        <h2>분야별 기부 비중</h2>
+        <p class="panel-sub">기부처 이름 키워드 자동 분류 · 3년 누적</p>
+      </div>
+      <div class="field-bars" id="field-bars"></div>
+      <p class="field-note" id="field-note">–</p>
+    </section>
 
-  <main>
-    <div id="table-wrap" class="table-wrap">
-      <table id="tbl">
-        <thead id="tbl-head"></thead>
-        <tbody id="tbl-body"></tbody>
+    <section class="controls" aria-label="기부처 검색과 필터">
+      <div class="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="rq" type="search" placeholder="기부처명 또는 공기업명 검색" autocomplete="off" aria-label="기부처명 검색">
+      </div>
+      <div class="chips" id="r-year-chips" role="group" aria-label="연도">
+        <button class="chip is-on" data-ryear="all" type="button">3년 합계</button>
+        <button class="chip" data-ryear="2025" type="button">2025</button>
+        <button class="chip" data-ryear="2024" type="button">2024</button>
+        <button class="chip" data-ryear="2023" type="button">2023</button>
+      </div>
+      <div class="sort-wrap">
+        <label for="r-sort" class="sr-only">정렬</label>
+        <select id="r-sort">
+          <option value="amount-desc">금액 높은순</option>
+          <option value="corp-desc">참여 공기업 수순</option>
+          <option value="count-desc">기부 건수순</option>
+          <option value="name">기부처명 가나다순</option>
+        </select>
+      </div>
+      <a class="btn btn-sm" id="recip-csv-btn" href="./data/alio_recipients_3yr.csv" download>
+        <span aria-hidden="true">⬇</span> 기부처 CSV
+      </a>
+    </section>
+
+    <div class="meta-line">
+      <p id="r-result-count">–</p>
+      <p id="r-result-sub" class="muted">–</p>
+    </div>
+
+    <div id="rtable-wrap" class="table-wrap">
+      <table id="rtbl">
+        <thead id="rtbl-head"></thead>
+        <tbody id="rtbl-body"></tbody>
       </table>
     </div>
-    <div id="card-list" class="card-list"></div>
-    <p id="empty" class="empty" hidden>조건에 맞는 기관이 없습니다.</p>
-    <p id="loading" class="empty">데이터를 불러오는 중…</p>
-    <p id="error" class="empty error" hidden></p>
-  </main>
+    <div id="rcard-list" class="card-list"></div>
+    <p id="r-empty" class="empty" hidden>조건에 맞는 기부처가 없습니다.</p>
+    <div class="more-wrap"><button class="btn btn-ghost" id="r-more" type="button" hidden>더 보기</button></div>
+
+    <p class="field-note">※ 기부 분야는 기부처 이름의 키워드로 자동 분류한 참고값입니다. ‘기타’에는 이름만으로 분류하기 어려운 기업 사회공헌재단·법인 등이 포함됩니다. 표기 통일(모금회·지회, 적십자사·지사, 초록우산·어린이재단 등)은 원본 표기를 대표 기부처로 묶어 합산한 것입니다.</p>
+  </section>
 
   <footer class="foot">
     <p><strong>출처</strong> · ALIO 공공기관 경영정보 공개시스템 <a href="https://www.alio.go.kr" target="_blank" rel="noopener">alio.go.kr</a> 「24. 사회공헌 활동」 정기공시(2026년 2분기, 기준일 2025-12-31)</p>
@@ -111,7 +198,7 @@
   </footer>
 </div>
 
-<!-- 기관 상세 -->
+<!-- 상세 시트 (기관 / 기부처 공용) -->
 <div id="sheet" class="sheet" hidden>
   <div class="sheet-backdrop" data-close="1"></div>
   <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">

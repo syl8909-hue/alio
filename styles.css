@@ -527,6 +527,120 @@ td.left { text-align: left; }
 .top-item { display: grid; grid-template-columns: 1fr auto; gap: 8px; font-size: 12.5px; }
 .top-item span:last-child { font-variant-numeric: tabular-nums; color: var(--text-2); }
 
+/* ------------------------------ tabs ---------------------------------- */
+.tabs {
+  display: flex;
+  gap: 4px;
+  padding: 5px;
+  margin: 0 0 14px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.tab {
+  border: 0;
+  background: transparent;
+  color: var(--text-2);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 9px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .12s ease, color .12s ease;
+}
+.tab:hover { color: var(--brand-ink); }
+.tab.is-on { background: var(--brand); color: #fff; }
+.tab:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.hero-top { min-width: 0; }
+.view { display: block; }
+
+.stat-value.small { font-size: 17px; line-height: 1.3; word-break: keep-all; }
+
+.btn-sm { padding: 7px 12px; font-size: 12.5px; }
+
+/* --------------------------- 분야별 비중 ------------------------------ */
+.field-bars { display: flex; flex-direction: column; gap: 9px; }
+.field-row { display: grid; grid-template-columns: 148px 1fr 62px; align-items: center; gap: 10px; }
+.field-name { display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; color: var(--text-2); }
+.field-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--text-3); }
+.field-track { height: 12px; background: var(--bg-sunk); border-radius: 999px; overflow: hidden; }
+.field-bar { height: 100%; border-radius: 999px; background: var(--text-3); min-width: 2px; }
+.field-val { text-align: right; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.field-val small { display: block; font-size: 10.5px; font-weight: 500; color: var(--text-3); }
+.field-note { margin: 10px 0 0; font-size: 11.5px; line-height: 1.6; color: var(--text-3); }
+
+.field-bar.relief, .field-dot.relief { background: #e11d48; }
+.field-bar.child, .field-dot.child { background: #f59e0b; }
+.field-bar.edu, .field-dot.edu { background: #2563eb; }
+.field-bar.local, .field-dot.local { background: #0f9d76; }
+.field-bar.welfare, .field-dot.welfare { background: #7c3aed; }
+.field-bar.etc, .field-dot.etc { background: #94a3b8; }
+
+/* --------------------------- 기부처 표/카드 --------------------------- */
+.rec-name { display: flex; flex-direction: column; gap: 3px; }
+.rec-name b { font-weight: 700; color: var(--text); }
+.rec-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 11.5px; color: var(--text-3); }
+
+.cat {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: var(--bg-sunk);
+  color: var(--text-2);
+}
+.cat.relief { background: rgba(225, 29, 72, .12); color: #be123c; }
+.cat.child { background: rgba(245, 158, 11, .16); color: #b45309; }
+.cat.edu { background: rgba(37, 99, 235, .12); color: var(--brand-ink); }
+.cat.local { background: rgba(15, 157, 118, .14); color: var(--accent); }
+.cat.welfare { background: rgba(124, 58, 237, .13); color: #6d28d9; }
+@media (prefers-color-scheme: dark) {
+  .cat.relief { color: #fda4af; }
+  .cat.child { color: #fcd34d; }
+  .cat.welfare { color: #c4b5fd; }
+}
+
+.r-amount { font-weight: 700; }
+.r-amount.none { color: var(--text-3); font-weight: 500; }
+.r-sub { display: block; font-size: 11.5px; color: var(--text-3); font-weight: 500; }
+
+/* --------------------------- 기부처 상세 시트 ------------------------- */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.s-table.corps { font-size: 11.5px; }
+.s-table.corps th, .s-table.corps td { padding: 7px 8px; white-space: nowrap; }
+.s-table.corps td:first-child { max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
+.s-table.corps tfoot td { font-weight: 700; border-top: 2px solid var(--line-strong); border-bottom: 0; }
+
+.raw-list { display: flex; flex-direction: column; gap: 6px; }
+.raw-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: baseline;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+.raw-item .raw-name { color: var(--text); word-break: break-all; }
+.raw-item .raw-amt { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.raw-item .raw-cnt { font-size: 10.5px; color: var(--text-3); white-space: nowrap; }
+.raw-more { margin-top: 8px; }
+.raw-more summary { cursor: pointer; font-size: 12px; color: var(--brand-ink); font-weight: 600; padding: 4px 0; }
+.raw-more .raw-list { margin-top: 8px; max-height: 320px; overflow-y: auto; padding-right: 2px; }
+
+.more-wrap { text-align: center; margin: 14px 0 0; }
+.more-wrap .btn { min-width: 180px; justify-content: center; }
+
 /* ------------------------------ footer -------------------------------- */
 .foot {
   margin-top: 28px;
@@ -545,9 +659,13 @@ td.left { text-align: left; }
   .card-list { display: block; }
   .hero h1 { font-size: 25px; }
   .stat-value { font-size: 21px; }
+  .stat-value.small { font-size: 16px; }
   .controls { position: static; }
   .sort-wrap { margin-left: 0; width: 100%; }
   .sort-wrap select { width: 100%; }
+  .field-row { grid-template-columns: 104px 1fr 54px; gap: 8px; }
+  .field-name { font-size: 11.5px; }
+  #recip-csv-btn { width: 100%; justify-content: center; }
 }
 
 @media (min-width: 861px) {
