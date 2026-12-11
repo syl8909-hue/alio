@@ -1,18 +1,22 @@
-# 공기업 사회공헌 5개년 비교 (ALIO)
+# 공기업 사회공헌·영업이익 5개년 비교 (ALIO)
 
-ALIO(공공기관 경영정보 공개시스템)의 **「24. 사회공헌 활동」** 정기공시에서
-**공기업군(시장형 14 + 준시장형 16 = 30개사)** 의 **2021~2025년** 기부금액과
-봉사활동 실적을 수집해 비교하는 정적 웹앱입니다. 기부내역 엑셀 150건의 개별 기부처 행을
-모아 **기부처 통합 통계**(5년 누적·연도별 금액, 건수, 참여 공기업 수, 분야별 비중)도 함께 제공합니다.
+ALIO(공공기관 경영정보 공개시스템)에서 **공기업군(시장형 14 + 준시장형 16 = 30개사)** 의
+**2021~2025년** 자료를 모아 비교하는 정적 웹앱입니다.
+
+- **영업이익 현황** — 「34. 요약 손익계산서(또는 요약 포괄손익계산서)」의 연도별 **영업이익·매출액·당기순이익**
+- **기관별 현황** — 「24. 사회공헌 활동」의 **기부금액·봉사활동 실적**
+- **주요 기부처 통계** — 기부내역 엑셀 150건의 개별 기부처 행을 모은 **통합 통계**(5년 누적·연도별 금액, 건수, 참여 공기업 수, 분야별 비중)
+
 빌드 도구 없이 GitHub Pages에 바로 올릴 수 있습니다.
 
-- 공시 기준: 2026년 2분기 정기공시 (기준일 2025-12-31) — 2021·2022년 수치는 같은 공시 본문의 소급 표기값
-- 데이터 출처: <https://www.alio.go.kr> — 항목별 공시 `reportFormRootNo=21502`
+- 공시 기준: 2026년 1분기(손익계산서)·2분기(사회공헌) 정기공시, 기준일 2025-12-31
+- 데이터 출처: <https://www.alio.go.kr> — 항목별 공시 `reportFormRootNo=31301`(손익계산서), `21502`(사회공헌)
 - 웹앱: <https://syl8909-hue.github.io/alio/>
 
 ## 통계 기간 선택
 
-**기관별 현황**과 **주요 기부처 통계** 두 탭 모두에서 같은 7개 기간을 고를 수 있습니다.
+**기관별 현황**·**주요 기부처 통계**·**영업이익 현황** 세 탭 모두에서 같은 7개 기간을 고를 수 있고,
+세 탭의 기간 선택은 서로 동기화됩니다.
 
 | 기간 | 값 | 적용 |
 |---|---|---|
@@ -22,27 +26,31 @@ ALIO(공공기관 경영정보 공개시스템)의 **「24. 사회공헌 활동�
 
 - 요약 카드(기간 합계, 공시 수집 n/30×연수, 엑셀 파싱), 연도별 추이 그래프, 분야별 비중 막대,
   순위 표·모바일 카드, 기관/기부처 상세 시트가 모두 선택 기간으로 다시 계산됩니다.
-- CSV 버튼은 **클릭 시점의 선택 기간**으로 파일을 만들어 내려받습니다(예: `alio_social_public_corp_2024.csv`).
-- 두 탭의 기간 선택은 서로 동기화됩니다.
+- CSV 버튼은 **클릭 시점의 선택 기간**으로 파일을 만들어 내려받습니다(예: `alio_social_public_corp_2024.csv`, `alio_operating_profit_2024.csv`).
 
 ## 구성
 
 ```
 alio-social-tracker/
-├── index.html                     # 화면 (탭: 기관별 현황 / 주요 기부처 통계)
+├── index.html                     # 화면 (탭: 기관별 현황 / 주요 기부처 통계 / 영업이익 현황)
 ├── styles.css                     # 모바일 우선, 라이트/다크 자동
 ├── app.js                         # 데이터 로딩·기간 필터·정렬·상세 시트·CSV (외부 라이브러리 없음)
 ├── .nojekyll                      # GitHub Pages에서 data/ 폴더 그대로 서빙
 ├── data/
 │   ├── social_data.json           # 앱이 읽는 구조화 데이터 (기부처 통합 통계 포함, 약 2.8MB)
 │   ├── alio_social_public_corp_5yr.csv  # 기관×연도 150행 CSV (UTF-8 BOM)
-│   └── alio_recipients_5yr.csv    # 기부처 통합 통계 7,559행 CSV (UTF-8 BOM)
-├── scripts/collect_alio.py        # 수집·파싱·기부처 집계 (로그인 불필요)
+│   ├── alio_recipients_5yr.csv    # 기부처 통합 통계 7,559행 CSV (UTF-8 BOM)
+│   ├── operating_profit_data.json # 영업이익 30개사 × 5개년 (원 단위)
+│   └── alio_operating_profit_5yr.csv    # 기관×연도 150행 영업이익 CSV (UTF-8 BOM)
+├── scripts/collect_alio.py        # 사회공헌 수집·파싱·기부처 집계 (로그인 불필요)
+├── scripts/collect_operating_profit.py  # 요약손익계산서 수집·검증 (로그인 불필요)
 ├── scripts/github-actions-collect.yml  # GitHub Actions 워크플로 정의(수동 배치용)
 ├── requirements.txt
 ├── tests/test_app.py              # app.js 렌더 검증 (quickjs + DOM 스텁)
 ├── tests/test_data.py             # 데이터·CSV·HTML/CSS·ES2017 검증
-└── .cache/details/                # 재실행용 상세행 캐시 (git 제외)
+├── tests/test_operating_profit.py # 영업이익 데이터·CSV·외부 수치 대조
+├── tests/test_operating_profit_ui.py # 영업이익 탭 렌더 검증
+└── .cache/                        # 재실행용 캐시 (git 제외)
 ```
 
 ## 수집 방식 (로그인 없이 동작)
@@ -52,6 +60,7 @@ alio-social-tracker/
 | 1 | `POST /item/itemOrganListJung.json` | 355개 기관의 `apbaId`, 기관명, 기관유형, 주무부처, 최신 `disclosureNo`, 첨부파일 목록 |
 | 2 | `GET /item/itemReportTerm.do?apbaId=..&reportFormRootNo=21502&disclosureNo=..` → `/upload/disclosure/.../doc.html` | 공시 본문의 요약표: **2021~2025년** 연도별 **기부금액**, **봉사활동 횟수**, 기준일·제출일 |
 | 3 | `GET /download/file.json?f={fileNo}&d={disclosureNo}` | 기부내역·봉사실적 원본(.xlsx/.xls/.pdf/.hwp/.hwpx/.zip) |
+| 4 | `GET /item/itemReportTerm.do?apbaId=..&reportFormRootNo=31301&disclosureNo=..` → 같은 `doc.html` | **요약손익계산서** 표: **2021~2025년** 연도별 **매출액·영업이익·당기순이익**(연결/별도, 단위 포함) |
 
 첨부 엑셀(기부내역)은 헤더 행을 찾아 `날짜·수령인·기부금액` 열을 인식하고,
 `계/합계` 행과 라벨 없는 총액 행을 제외한 뒤 합계를 계산합니다. 한 파일에 레이아웃이 다른
@@ -79,18 +88,33 @@ alio-social-tracker/
   교육·장학, 지역사회·문화·환경, 기타)에 자동 배정한 참고값입니다(수동 보정 없음).
 - `social_data.json`은 정적 로딩 부담을 줄이기 위해 공백 없는 JSON으로 쓰며 약 **2.8MB**입니다.
 
+### 영업이익 수집·검증 규칙
+
+- 표의 연도 열 중 **`20XX년 결산`**(기말·연간)만 쓰고 **반기·분기 열은 버린다** — 한 개 기관의
+  최신 공시 본문에 5개년 결산 열이 모두 들어 있어, 30개사 × 5개년이 한 번에 채워진다.
+- 표가 **연결·별도**로 나뉘면 **연결을 먼저** 쓰고, 구분 없이 한 표만 있으면 그 값을 쓴다(`basis`에 기록).
+  2026년 1분기 공시 기준 연결 25개사, 단일 표 5개사다.
+- 단위는 표 머리글 `(단위: 백만원)` 등에서 읽어 **원으로 환산**한다(30개사 모두 백만원).
+- 표 안에서 **영업이익 = 매출액 − 매출원가 − 판관비**, **매출액순이익률 = 당기순이익 ÷ 매출액**을
+  재계산해 어긋난 연도를 `validation`에 남긴다(현재 불일치 0건).
+- 금융업 재무제표를 쓰는 주택도시보증공사는 판관비가 `-`이고 `영업이익 = 순매출 − 매출원가`다.
+- 외부 공개 수치와 대조: 한국전력 2025 영업이익 13조 4,906억·2022 영업손실 32조 6,552억,
+  인천국제공항공사 2025 8,811억, 한국공항공사 2025 영업손실 187억 — 모두 일치.
+
 ## 실행
 
 ```bash
 pip install -r requirements.txt
-python3 scripts/collect_alio.py            # 30개사 × 5개년 (상세행 캐시 사용, 1~5분)
+python3 scripts/collect_alio.py            # 사회공헌 30개사 × 5개년 (상세행 캐시 사용, 1~5분)
+python3 scripts/collect_operating_profit.py # 영업이익 30개사 × 5개년 (본문 캐시 사용, 1분 이내)
 python3 scripts/collect_alio.py --limit 3  # 테스트
 python3 scripts/collect_alio.py --no-parse # 첨부 다운로드/파싱 생략 (빠름)
 python3 scripts/collect_alio.py --refresh  # 상세행 캐시 무시하고 다시 내려받기
 ```
 
 결과는 `data/social_data.json`, `data/alio_social_public_corp_5yr.csv`,
-`data/alio_recipients_5yr.csv` 에 저장됩니다.
+`data/alio_recipients_5yr.csv`, `data/operating_profit_data.json`,
+`data/alio_operating_profit_5yr.csv` 에 저장됩니다.
 
 ## 주요 결과 (2026년 2분기 공시 기준)
 
@@ -121,6 +145,22 @@ python3 scripts/collect_alio.py --refresh  # 상세행 캐시 무시하고 다�
 분야별 비중(이름 키워드 자동 분류): 기타 37.32%, 사회복지·취약계층 23.84%,
 지역사회·문화·환경 16.29%, 교육·장학 12.78%, 아동·청소년 7.77%, 재해·구호·의료 2.00%.
 상위 10개 기부처 집중도 50.66%.
+
+### 영업이익 (2026년 1분기 공시, 연결 우선)
+
+| 연도 | 영업이익 합계(원) | 흑자 | 적자 | 매출액 합계(원) |
+|---|---:|---:|---:|---:|
+| 2021 | 1,986,695,000,000 | 18 | 12 | 185,853,811,000,000 |
+| 2022 | -25,006,264,000,000 | 21 | 9 | 237,834,942,000,000 |
+| 2023 | -2,040,940,000,000 | 25 | 5 | 236,116,101,000,000 |
+| 2024 | 18,199,730,000,000 | 26 | 4 | 236,349,078,000,000 |
+| 2025 | 25,411,874,000,000 | 25 | 5 | 234,840,075,000,000 |
+| **합계** | **18,551,095,000,000** | | | |
+
+- 5개년 누적 상위: 한국가스공사 10조 3,611억, 한국토지주택공사 7조 2,042억, 한국수력원자력 6조 3,759억.
+- 5개년 누적 적자: 한국전력공사 -21조 1,880억(2022년 -32조 6,552억이 결정적), 주택도시보증공사 -4조 3,609억,
+  한국철도공사 -2조 1,526억.
+- 2021~2025년 내내 영업이익이 적자인 기관은 한국공항공사·한국광해광업공단·한국철도공사 세 곳이다.
 
 ## 데이터 구조 (`social_data.json`)
 
@@ -205,8 +245,10 @@ git push origin main
 ## 검증
 
 ```bash
-python3 tests/test_app.py    # app.js 렌더 (기관별 현황 + 기부처 통계 + 기간 전환 + 상세 시트 + CSV)
-python3 tests/test_data.py   # ES2017 파싱, HTML id/CSS 클래스, JSON 구조, 2021·2022 정합성, CSV
+python3 tests/test_app.py                  # app.js 렌더 (기관별 현황 + 기부처 통계 + 기간 전환 + 상세 시트 + CSV)
+python3 tests/test_data.py                 # ES2017 파싱, HTML id/CSS 클래스, JSON 구조, 2021·2022 정합성, CSV
+python3 tests/test_operating_profit.py     # 영업이익 150건·계산 정합성·외부 수치 대조·CSV
+python3 tests/test_operating_profit_ui.py  # 영업이익 탭 렌더·정렬·필터·상세 시트·CSV·탭 전환
 ```
 
 `test_app.py`는 quickjs와 최소 DOM 스텁으로 `기관별 현황`(5개년 요약·추이·표·카드·필터·검색·기간 전환·상세 시트)과

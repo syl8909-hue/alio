@@ -347,6 +347,8 @@ a:hover { text-decoration: underline; }
 table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 #tbl.is-wide { font-size: 12.5px; }
 #tbl.is-wide thead th, #tbl.is-wide tbody td { padding-left: 8px; padding-right: 8px; }
+#optbl.is-wide { font-size: 12px; }
+#optbl.is-wide thead th, #optbl.is-wide tbody td { padding-left: 7px; padding-right: 7px; }
 #rtbl.is-wide { font-size: 12px; }
 #rtbl.is-wide thead th, #rtbl.is-wide tbody td { padding-left: 6px; padding-right: 6px; }
 #rtbl.is-wide .rec-name b { display: block; max-width: 190px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -428,6 +430,10 @@ td.left { text-align: left; }
 
 .delta-up { color: var(--accent); font-weight: 700; }
 .delta-down { color: #e11d48; font-weight: 700; }
+.neg { color: #e11d48; }
+.trend-bar.neg { background: linear-gradient(180deg, #fb7185 0%, #be123c 100%); }
+.year-row .bar.neg { background: linear-gradient(90deg, #fb7185, #be123c); }
+.s-table td.neg { color: #e11d48; font-weight: 700; }
 
 .flag {
   display: inline-block;
@@ -697,7 +703,7 @@ td.left { text-align: left; }
   .trend.is-five .trend-delta { font-size: 9.5px; }
   .field-row { grid-template-columns: 104px 1fr 54px; gap: 8px; }
   .field-name { font-size: 11.5px; }
-  #recip-csv-btn { width: 100%; justify-content: center; }
+  #recip-csv-btn, #op-csv-btn { width: 100%; justify-content: center; }
 }
 
 @media (min-width: 861px) {

@@ -49,13 +49,14 @@ js_ids = set(re.findall(r"\$\('([^']+)'\)", js))
 missing_ids = sorted(js_ids - html_ids)
 check("app.js가 쓰는 id가 모두 HTML에 존재", not missing_ids, missing_ids)
 check("탭·뷰 요소 존재",
-      {"tab-inst", "tab-recipients", "view-inst", "view-recipients"} <= html_ids)
+      {"tab-inst", "tab-recipients", "view-inst", "view-recipients",
+       "tab-op", "view-op"} <= html_ids)
 check("기간 선택 요소 존재",
       {"period", "r-period", "stat-total-label", "r-stat-count-label", "r-stat-top1-label", "field-sub"} <= html_ids)
-check("두 탭에 같은 7개 기간 옵션",
-      len(re.findall(r'<option value="2021-2025"', html)) == 2 and
-      len(re.findall(r'<option value="2023-2025"', html)) == 2 and
-      all(len(re.findall(r'<option value="%d"' % y, html)) == 2 for y in YEARS))
+check("세 탭에 같은 7개 기간 옵션",
+      len(re.findall(r'<option value="2021-2025"', html)) == 3 and
+      len(re.findall(r'<option value="2023-2025"', html)) == 3 and
+      all(len(re.findall(r'<option value="%d"' % y, html)) == 3 for y in YEARS))
 check("기부처 통계 요소 존재",
       {"rtbl", "rtbl-head", "rtbl-body", "rcard-list", "r-empty", "rq", "r-sort",
        "field-bars", "field-note", "r-stat-count", "r-stat-top1",

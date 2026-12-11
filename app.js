@@ -9,6 +9,8 @@
   var DATA_URL = './data/social_data.json';
   var CSV_URL = './data/alio_social_public_corp_5yr.csv';
   var RECIPIENT_CSV_URL = './data/alio_recipients_5yr.csv';
+  var OP_DATA_URL = './data/operating_profit_data.json';
+  var OP_CSV_URL = './data/alio_operating_profit_5yr.csv';
   var YEARS_ALL = [2021, 2022, 2023, 2024, 2025];
 
   var PERIODS = [
@@ -34,7 +36,12 @@
     rq: '',
     rsort: 'amount-desc',
     rlimit: 200,
-    rcurrent: null
+    rcurrent: null,
+    opData: null,
+    opq: '',
+    opType: '전체',
+    opSort: 'op-desc',
+    opCurrent: null
   };
 
   /* ----------------------------- 유틸 ----------------------------- */
@@ -922,15 +929,18 @@
         return;
       }
     } catch (e) { /* Blob 미지원 시 정적 파일 링크를 그대로 둔다 */ }
-    el.setAttribute('href', el.id === 'recip-csv-btn' ? RECIPIENT_CSV_URL : CSV_URL);
+    el.setAttribute('href', el.id === 'recip-csv-btn' ? RECIPIENT_CSV_URL
+      : (el.id === 'op-csv-btn' ? OP_CSV_URL : CSV_URL));
   }
 
   function updateCsvLinks() {
     var tag = pTag();
     var c = $('csv-btn');
     var r = $('recip-csv-btn');
+    var o = $('op-csv-btn');
     if (c) c.setAttribute('download', 'alio_social_public_corp_' + tag + '.csv');
     if (r) r.setAttribute('download', 'alio_recipients_' + tag + '.csv');
+    if (o) o.setAttribute('download', 'alio_operating_profit_' + tag + '.csv');
   }
 
   /* CSV는 클릭 시점에 선택 기간으로 만들어 내려받는다 (매 렌더마다 1MB 문자열을 만들지 않는다). */
@@ -942,12 +952,466 @@
     triggerDownload($('recip-csv-btn'), buildRecipientCsv(), 'alio_recipients_' + pTag() + '.csv');
   }
 
+  /* ==========================================================================
+     영업이익 현황 (34. 요약 손익계산서)
+     ========================================================================== */
+  function opData() { return state.opData || null; }
+
+  function opInsts() { return (opData() && opData().institutions) || []; }
+
+  function opYear(inst, y) {
+    return (inst.years && inst.years[String(y)]) || null;
+  }
+
+  function opProfit(inst, y) {
+    var r = opYear(inst, y);
+    return r ? r.operatingProfit : null;
+  }
+
+  function opRevenue(inst, y) {
+    var r = opYear(inst, y);
+    return r ? r.revenue : null;
+  }
+
+  function opNet(inst, y) {
+    var r = opYear(inst, y);
+    return r ? r.netIncome : null;
+  }
+
+  function opSum(inst) {
+    var ys = pYears(), t = 0, any = false;
+    for (var i = 0; i < ys.length; i++) {
+      var v = opProfit(inst, ys[i]);
+      if (v !== null && v !== undefined) { t += v; any = true; }
+    }
+    return any ? t : null;
+  }
+
+  function opRevSum(inst) {
+    var ys = pYears(), t = 0, any = false;
+    for (var i = 0; i < ys.length; i++) {
+      var v = opRevenue(inst, ys[i]);
+      if (v !== null && v !== undefined) { t += v; any = true; }
+    }
+    return any ? t : null;
+  }
+
+  function opMargin(inst) {
+    var op = opSum(inst), rev = opRevSum(inst);
+    if (op === null || !rev) return null;
+    return op / rev * 100;
+  }
+
+  /* 기간 첫해→마지막해(단일 연도는 전년 대비) 증감. 적자 구간은 금액과 전환 여부로 보여준다. */
+  function opDelta(inst) {
+    var ys = pYears(), base, cur;
+    if (ys.length > 1) {
+      base = opProfit(inst, ys[0]);
+      cur = opProfit(inst, ys[ys.length - 1]);
+    } else {
+      cur = opProfit(inst, ys[0]);
+      base = opProfit(inst, ys[0] - 1);
+    }
+    if (cur === null || cur === undefined || base === null || base === undefined) return null;
+    var diff = cur - base;
+    var label;
+    if (base <= 0 && cur > 0) label = '흑자전환';
+    else if (base > 0 && cur <= 0) label = '적자전환';
+    else if (base < 0 && cur < 0) label = diff > 0 ? '적자축소' : '적자확대';
+    else {
+      var p = base > 0 ? diff / base * 100 : null;
+      label = p === null ? (diff >= 0 ? '▲' : '▼') : (p >= 0 ? '▲ ' : '▼ ') + Math.abs(p).toFixed(1) + '%';
+    }
+    return { diff: diff, label: label };
+  }
+
+  /* 원 금액을 '13조4,906억'처럼 줄여 쓴다. */
+  function opShort(n) {
+    if (n === null || n === undefined || isNaN(n)) return '–';
+    n = Number(n);
+    var sign = n < 0 ? '-' : '';
+    var a = Math.abs(n);
+    if (a >= 1e12) {
+      var jo = Math.floor(a / 1e12);
+      var eok = Math.round((a % 1e12) / 1e8);
+      return sign + group(jo) + '조' + (eok ? group(eok) + '억' : '');
+    }
+    if (a >= 1e8) return sign + group(Math.round(a / 1e8)) + '억';
+    if (a >= 1e4) return sign + group(Math.round(a / 1e4)) + '만';
+    return sign + group(a);
+  }
+
+  function opTag(inst) {
+    return '<span class="badge' + (inst.basis === '연결' ? '' : ' q') + '">' + esc(inst.basis || '–') + '</span>';
+  }
+
+  function opFiltered() {
+    var q = state.opq.trim().toLowerCase();
+    var list = opInsts().filter(function (inst) {
+      if (state.opType !== '전체' && inst.typeShort !== state.opType) return false;
+      if (!q) return true;
+      var hay = (inst.name + ' ' + (inst.ministry || '') + ' ' + (inst.apbaId || '')).toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+
+    var sort = state.opSort;
+    list.sort(function (a, b) {
+      if (sort === 'name') return a.name.localeCompare(b.name, 'ko');
+      if (sort === 'revenue-desc') {
+        var ar = opRevSum(a), br = opRevSum(b);
+        if (ar === null) ar = -1;
+        if (br === null) br = -1;
+        return br - ar;
+      }
+      if (sort === 'margin-desc') {
+        var am = opMargin(a), bm = opMargin(b);
+        if (am === null) am = -99999;
+        if (bm === null) bm = -99999;
+        return bm - am;
+      }
+      if (sort === 'growth-desc') {
+        var ad = opDelta(a), bd = opDelta(b);
+        var av = ad ? ad.diff : -Infinity, bv = bd ? bd.diff : -Infinity;
+        return bv - av;
+      }
+      var aop = opSum(a), bop = opSum(b);
+      if (aop === null) aop = -Infinity;
+      if (bop === null) bop = -Infinity;
+      if (sort === 'op-asc') return aop - bop;
+      return bop - aop;
+    });
+    return list;
+  }
+
+  function opTotals() {
+    var ys = pYears(), op = 0, rev = 0, pos = 0, neg = 0, zero = 0, counted = 0;
+    var best = null, worst = null;
+    opInsts().forEach(function (inst) {
+      var v = opSum(inst);
+      if (v === null) return;
+      counted++;
+      op += v;
+      var r = opRevSum(inst);
+      if (r !== null) rev += r;
+      if (v > 0) pos++;
+      else if (v < 0) neg++;
+      else zero++;
+      if (!best || v > best.v) best = { inst: inst, v: v };
+      if (!worst || v < worst.v) worst = { inst: inst, v: v };
+    });
+    return { op: op, rev: rev, pos: pos, neg: neg, zero: zero, counted: counted,
+             best: best, worst: worst, years: ys };
+  }
+
+  function renderOpSummary() {
+    if (!opData()) return;
+    var t = opTotals();
+    $('op-stat-total-label').textContent = pWord() + ' 영업이익 합계';
+    $('op-stat-total').innerHTML = (t.op < 0 ? '-' : '') + '<small>' + opShort(Math.abs(t.op)) + '</small>원';
+    $('op-stat-total-sub').textContent = won(t.op) + ' · ' + pRange() + ' ' + t.counted + '개사 합계';
+
+    $('op-stat-count').innerHTML = '<small>' + t.pos + '</small> / ' + t.neg;
+    $('op-stat-count-sub').textContent = '흑자 ' + t.pos + '개사 · 적자 ' + t.neg + '개사' +
+      (t.zero ? ' · 0원 ' + t.zero + '개사' : '') + ' (영업이익 기준)';
+
+    var margin = t.rev ? t.op / t.rev * 100 : null;
+    $('op-stat-margin').innerHTML = margin === null ? '–' : margin.toFixed(1) + '<small>%</small>';
+    $('op-stat-margin-sub').textContent = '매출액 ' + (t.rev ? opShort(t.rev) + '원' : '–') + ' 대비';
+
+    var useBest = t.worst && t.worst.v < 0 ? false : true;
+    var focus = useBest ? t.best : t.worst;
+    $('op-stat-worst-label').textContent = useBest ? '최대 흑자 기업' : '최대 적자 기업';
+    $('op-stat-worst').textContent = focus ? focus.inst.name : '–';
+    $('op-stat-worst-sub').textContent = focus ? won(focus.v) + ' · ' + pSumLabel() : '–';
+  }
+
+  function renderOpTrend() {
+    if (!opData()) return;
+    var per = (opData().summary || {}).perYear || {};
+    var ys = pYears();
+    var vals = ys.map(function (y) {
+      var r = per[String(y)] || {};
+      return r.operatingProfitTotal || 0;
+    });
+    var max = 0;
+    vals.forEach(function (v) { if (Math.abs(v) > max) max = Math.abs(v); });
+    if (!max) max = 1;
+
+    var html = '';
+    for (var i = 0; i < ys.length; i++) {
+      var v = vals[i];
+      var h = Math.max(6, Math.round(Math.abs(v) / max * 100));
+      var delta = i > 0 ? v - vals[i - 1] : null;
+      var cls = delta === null ? '' : (delta >= 0 ? 'up' : 'down');
+      var arrow = delta === null ? '' : (delta >= 0 ? '▲ ' : '▼ ');
+      html += '<div class="trend-col">' +
+        '<div class="trend-bar-wrap"><div class="trend-bar' + (v < 0 ? ' neg' : '') + '" style="height:' + h + '%"></div></div>' +
+        '<div><div class="trend-year">' + ys[i] + '년</div>' +
+        '<div class="trend-val">' + opShort(v) + '원</div>' +
+        '<div class="trend-delta ' + cls + '">' +
+        (delta === null ? (pIsMulti() ? '기준연도' : '선택 연도') : arrow + opShort(Math.abs(delta)) + '원') +
+        '</div></div>' +
+        '</div>';
+    }
+    var trend = $('op-trend');
+    trend.innerHTML = html;
+    trend.style.gridTemplateColumns = ys.length === 1 ? 'minmax(0, 220px)' : 'repeat(' + ys.length + ', minmax(0, 1fr))';
+    trend.className = 'trend' + (ys.length === 1 ? ' is-single' : '') + (ys.length >= 5 ? ' is-five' : '');
+
+    var first = per[String(ys[0])] || {};
+    var last = per[String(ys[ys.length - 1])] || {};
+    var fc = first.surplusCount === undefined ? '–' : first.surplusCount + '개사 흑자 / ' + first.deficitCount + '개사 적자';
+    var lc = last.surplusCount === undefined ? '–' : last.surplusCount + '개사 흑자 / ' + last.deficitCount + '개사 적자';
+    $('op-trend-sub').textContent = ys.length > 1
+      ? '단위: 원 · ' + ys[0] + '년 ' + fc + ' → ' + ys[ys.length - 1] + '년 ' + lc
+      : '단위: 원 · ' + ys[0] + '년 ' + fc;
+  }
+
+  function opHeadHtml() {
+    var ys = pYears();
+    var h = '<tr><th class="left" style="width:34px">#</th><th class="left">기관</th>';
+    if (ys.length > 1) {
+      ys.forEach(function (y) { h += '<th>' + y + '</th>'; });
+      h += '<th>' + pSumLabel() + '</th><th>기간 증감</th><th>기준</th><th>공시</th>';
+    } else {
+      h += '<th>' + ys[0] + ' 영업이익</th><th>영업이익률</th><th>매출액</th><th>전년 대비</th><th>기준</th><th>공시</th>';
+    }
+    return h + '</tr>';
+  }
+
+  function opLinkCell(inst) {
+    return '<td><a href="' + esc(inst.alioPageUrl) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" aria-label="ALIO 손익계산서 원문">↗</a></td>';
+  }
+
+  function renderOpTable(list) {
+    $('optbl-head').innerHTML = opHeadHtml();
+    var ys = pYears();
+    var html = '';
+    list.forEach(function (inst, idx) {
+      var rankCls = idx < 3 ? 'rank top3' : 'rank';
+      html += '<tr class="row" data-opid="' + esc(inst.apbaId) + '" tabindex="0" role="button" aria-label="' + esc(inst.name) + ' 영업이익 상세 보기">';
+      html += '<td class="left"><span class="' + rankCls + '">' + (idx + 1) + '</span></td>';
+      html += '<td class="left"><div class="inst"><span class="inst-name">' + esc(inst.name) + '</span>' +
+        '<span class="inst-meta"><span class="badge' + (inst.typeShort === '준시장형' ? ' q' : '') + '">' + esc(inst.typeShort) + '</span>' +
+        esc(inst.ministry || '') + '</span></div></td>';
+      if (ys.length > 1) {
+        ys.forEach(function (y) {
+          var v = opProfit(inst, y);
+          html += '<td>' + (v === null || v === undefined ? '<span class="amt none">–</span>'
+            : '<span class="amt' + (v < 0 ? ' neg' : '') + '">' + num(v) + '</span>') + '</td>';
+        });
+        var t = opSum(inst);
+        html += '<td><span class="amt' + (t !== null && t < 0 ? ' neg' : '') + '">' +
+          (t === null ? '–' : num(t)) + '</span></td>';
+        var d = opDelta(inst);
+        html += '<td><span class="' + (d === null ? '' : (d.diff >= 0 ? 'delta-up' : 'delta-down')) + '">' +
+          (d === null ? '–' : d.label) + '</span></td>';
+        html += '<td>' + opTag(inst) + '</td>';
+      } else {
+        var v1 = opProfit(inst, ys[0]);
+        var rev1 = opRevenue(inst, ys[0]);
+        var m1 = (v1 !== null && rev1) ? v1 / rev1 * 100 : null;
+        html += '<td><span class="amt' + (v1 !== null && v1 < 0 ? ' neg' : '') + '">' +
+          (v1 === null ? '–' : num(v1)) + '</span></td>';
+        html += '<td>' + (m1 === null ? '–' : m1.toFixed(1) + '%') + '</td>';
+        html += '<td>' + (rev1 === null ? '–' : num(rev1)) + '</td>';
+        var d1 = opDelta(inst);
+        html += '<td><span class="' + (d1 === null ? '' : (d1.diff >= 0 ? 'delta-up' : 'delta-down')) + '">' +
+          (d1 === null ? '–' : d1.label) + '</span></td>';
+        html += '<td>' + opTag(inst) + '</td>';
+      }
+      html += opLinkCell(inst);
+      html += '</tr>';
+    });
+    $('optbl-body').innerHTML = html;
+    var tbl = $('optbl');
+    if (tbl) tbl.className = ys.length >= 5 ? 'is-wide' : '';
+  }
+
+  function renderOpCards(list) {
+    var html = '';
+    var ys = pYears();
+    list.forEach(function (inst) {
+      var max = 0;
+      ys.forEach(function (y) {
+        var v = opProfit(inst, y);
+        if (v !== null && Math.abs(v) > max) max = Math.abs(v);
+      });
+      var t = opSum(inst);
+      html += '<article class="card" data-opid="' + esc(inst.apbaId) + '" role="button" tabindex="0" aria-label="' + esc(inst.name) + ' 영업이익 상세 보기">';
+      html += '<div class="card-head"><div><p class="card-title">' + esc(inst.name) + '</p>' +
+        '<p class="card-meta"><span class="badge' + (inst.typeShort === '준시장형' ? ' q' : '') + '">' + esc(inst.typeShort) + '</span> ' +
+        esc(inst.ministry || '') + '</p></div>' +
+        '<div class="card-total"><b class="' + (t !== null && t < 0 ? 'neg' : '') + '">' +
+        (t === null ? '–' : opShort(t) + '원') + '</b><span>' + pSumLabel() + ' 영업이익</span></div></div>';
+      html += '<div class="year-rows">';
+      ys.forEach(function (y) {
+        var v = opProfit(inst, y);
+        var w = (v !== null && max) ? Math.max(2, Math.round(Math.abs(v) / max * 100)) : 0;
+        html += '<div class="year-row"><span class="y">' + y + '</span>' +
+          '<span class="bar-track"><span class="bar' + (v !== null && v < 0 ? ' neg' : '') + '" style="width:' + w + '%"></span></span>' +
+          '<span class="v">' + (v === null ? '–' : opShort(v) + '원') + '</span></div>';
+      });
+      html += '</div></article>';
+    });
+    $('opcard-list').innerHTML = html;
+  }
+
+  function renderOp() {
+    if (!opData()) return;
+    $('op-loading').hidden = true;
+    var list = opFiltered();
+    $('optbl-wrap').hidden = list.length === 0;
+    $('op-empty').hidden = list.length !== 0;
+    $('op-result-count').textContent = list.length + '개 기관';
+    $('op-result-sub').textContent = (pIsMulti() ? pRange() + ' 누적' : pYears()[0] + '년') + ' 영업이익 기준 · ' +
+      ({ 'op-desc': '영업이익 높은순', 'op-asc': '영업이익 낮은순', 'revenue-desc': '매출액순',
+         'margin-desc': '영업이익률순', 'growth-desc': '증감순', 'name': '가나다순' }[state.opSort] || '');
+    renderOpTable(list);
+    renderOpCards(list);
+  }
+
+  function donationOf(apbaId, y) {
+    var insts = state.insts || [];
+    for (var i = 0; i < insts.length; i++) {
+      if (insts[i].apbaId !== apbaId) continue;
+      var yr = insts[i].years && insts[i].years[String(y)];
+      return yr ? yr.donationOfficial : null;
+    }
+    return null;
+  }
+
+  function renderOpSheet(inst) {
+    var ys = YEARS_ALL;
+    var total = 0, any = false;
+    for (var i = 0; i < ys.length; i++) {
+      var v = opProfit(inst, ys[i]);
+      if (v !== null && v !== undefined) { total += v; any = true; }
+    }
+    var html = '';
+    html += '<h3 id="sheet-title">' + esc(inst.name) + '</h3>';
+    html += '<p class="s-meta"><span class="badge' + (inst.typeShort === '준시장형' ? ' q' : '') + '">' + esc(inst.type) + '</span>' +
+      esc(inst.ministry || '') + ' · 기관코드 ' + esc(inst.apbaId) + ' · ' + esc(inst.basis || '–') + ' 기준' +
+      (inst.asOfDate ? ' · 기준일 ' + esc(inst.asOfDate) : '') + '</p>';
+
+    html += '<div class="s-grid">';
+    ys.forEach(function (y) {
+      var v = opProfit(inst, y);
+      var rev = opRevenue(inst, y);
+      var m = (v !== null && rev) ? v / rev * 100 : null;
+      html += '<div class="s-cell"><div class="y">' + y + '년</div>' +
+        '<div class="a' + (v !== null && v < 0 ? ' neg' : '') + '">' + (v === null ? '–' : num(v) + '원') + '</div>' +
+        '<div class="v">' + (m === null ? '영업이익률 –' : '영업이익률 ' + m.toFixed(1) + '%') + '</div></div>';
+    });
+    html += '</div>';
+
+    html += '<p class="muted" style="font-size:12.5px;margin:0">5개년 영업이익 합계 <strong style="color:var(--text)">' +
+      (any ? won(total) : '–') + '</strong> · ' + esc(inst.basis || '') + ' 재무제표 기준' +
+      (inst.statementTitle ? ' (' + esc(inst.statementTitle) + ')' : '') + '</p>';
+
+    html += '<div class="s-section"><h4>연도별 손익 (공시 원문)</h4><div class="table-scroll">' +
+      '<table class="s-table corps"><thead><tr><th>연도</th><th>매출액</th><th>영업이익</th><th>영업이익률</th>' +
+      '<th>당기순이익</th><th>기부금</th><th>기부금/영업이익</th></tr></thead><tbody>';
+    ys.forEach(function (y) {
+      var v = opProfit(inst, y);
+      var rev = opRevenue(inst, y);
+      var net = opNet(inst, y);
+      var don = donationOf(inst.apbaId, y);
+      var m = (v !== null && rev) ? v / rev * 100 : null;
+      var ratio = (v !== null && v > 0 && don !== null) ? don / v * 100 : null;
+      html += '<tr><td>' + y + '</td><td>' + (rev === null ? '–' : num(rev)) + '</td>' +
+        '<td class="' + (v !== null && v < 0 ? 'neg' : '') + '">' + (v === null ? '–' : num(v)) + '</td>' +
+        '<td>' + (m === null ? '–' : m.toFixed(1) + '%') + '</td>' +
+        '<td>' + (net === null ? '–' : num(net)) + '</td>' +
+        '<td>' + (don === null ? '–' : num(don)) + '</td>' +
+        '<td>' + (ratio === null ? '–' : ratio.toFixed(2) + '%') + '</td></tr>';
+    });
+    html += '</tbody></table></div></div>';
+
+    if (inst.note) {
+      html += '<p class="note">' + esc(inst.note) + '</p>';
+    }
+
+    html += '<p class="note">기부금은 같은 해 ALIO 「24. 사회공헌 활동」 공시 금액입니다. 영업이익이 적자인 해에는 기부금 대비 비율을 표시하지 않습니다. 금액은 모두 원 단위로 환산했고, 공시 단위는 ' +
+      esc(inst.unit || '–') + '입니다.</p>';
+
+    html += '<div class="s-section"><h4>공시 원문</h4><div class="files">';
+    html += '<a class="file-link" href="' + esc(inst.alioPageUrl) + '" target="_blank" rel="noopener">' +
+      '<span class="ext">ALIO</span><span class="fname">요약 손익계산서 공시 보기 (' + esc(inst.disclosureNo || '') + ')</span>' +
+      '<span class="arrow">↗</span></a>';
+    html += '</div></div>';
+
+    $('sheet-body').innerHTML = html;
+    $('sheet').hidden = false;
+    document.body.style.overflow = 'hidden';
+    var btn = document.querySelector('.sheet-close');
+    if (btn) btn.focus();
+  }
+
+  function openOpById(id) {
+    var list = opInsts();
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].apbaId === id) {
+        state.opCurrent = list[i];
+        renderOpSheet(list[i]);
+        return;
+      }
+    }
+  }
+
+  function buildOpCsv() {
+    if (!opData()) return '';
+    var ys = pYears();
+    var rows = [[
+      '기관유형', '기관명', '기관코드', '주무부처', '연도',
+      '영업이익(원)', '매출액(원)', '영업이익률(%)', '당기순이익(원)',
+      '재무제표기준', '공시단위', 'ALIO 공시 링크'
+    ]];
+    opInsts().forEach(function (inst) {
+      ys.forEach(function (y) {
+        var r = opYear(inst, y) || {};
+        var op = r.operatingProfit, rev = r.revenue, net = r.netIncome;
+        var m = (op !== null && op !== undefined && rev) ? (op / rev * 100).toFixed(2) : '';
+        rows.push([
+          inst.type, inst.name, inst.apbaId, inst.ministry, y,
+          (op === null || op === undefined) ? '' : op,
+          (rev === null || rev === undefined) ? '' : rev,
+          m,
+          (net === null || net === undefined) ? '' : net,
+          inst.basis || '', inst.unit || '', inst.alioPageUrl
+        ]);
+      });
+    });
+    return csvText(rows);
+  }
+
+  function downloadOpCsv() {
+    triggerDownload($('op-csv-btn'), buildOpCsv(), 'alio_operating_profit_' + pTag() + '.csv');
+  }
+
+  function renderOpAll() {
+    if (!opData()) return;
+    renderOpSummary();
+    renderOpTrend();
+    renderOp();
+    var src = opData().source || {};
+    var per = opData().disclosurePeriod || {};
+    var basis = (opData().summary || {}).basisCounts || {};
+    $('op-source-line').textContent = '출처: ALIO 「' + (src.reportName || '34. 요약 손익계산서') + '」 ' +
+      (per.critYyyy || '') + '년 ' + (per.quartNa || '') + ' 정기공시 · 재무제표 기준 연결 ' +
+      (basis['연결'] || 0) + '개사 / 단일 ' + (basis['단일'] || 0) + '개사' +
+      (basis['별도'] ? ' / 별도 ' + basis['별도'] + '개사' : '') +
+      ' · 영업이익은 각 기관 공시 표의 연도별 결산 값입니다.';
+  }
+
   /* ----------------------------- 기간 컨트롤 ----------------------------- */
   function syncPeriodControls() {
     var p = $('period');
     var r = $('r-period');
+    var o = $('op-period');
     if (p) p.value = state.period;
     if (r) r.value = state.period;
+    if (o) o.value = state.period;
   }
 
   function renderAll() {
@@ -960,6 +1424,7 @@
       renderFieldBars();
       renderRecipients();
     }
+    if (opData()) renderOpAll();
     updateCsvLinks();
     syncPeriodControls();
   }
@@ -998,6 +1463,9 @@
     $('r-period').addEventListener('change', function (e) {
       setPeriod(e.target.value);
     });
+    $('op-period').addEventListener('change', function (e) {
+      setPeriod(e.target.value);
+    });
 
     $('sort').addEventListener('change', function (e) {
       state.sort = e.target.value;
@@ -1018,6 +1486,7 @@
       state.tab = tab;
       $('view-inst').hidden = tab !== 'inst';
       $('view-recipients').hidden = tab !== 'recipients';
+      $('view-op').hidden = tab !== 'op';
       Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (b) {
         var on = b.getAttribute('data-tab') === tab;
         b.classList.toggle('is-on', on);
@@ -1071,6 +1540,10 @@
         e.preventDefault();
         openRecipient(document.activeElement.getAttribute('data-rname'));
       }
+      if ((e.key === 'Enter' || e.key === ' ') && document.activeElement && document.activeElement.getAttribute('data-opid')) {
+        e.preventDefault();
+        openOpById(document.activeElement.getAttribute('data-opid'));
+      }
     });
 
     $('sheet').addEventListener('click', function (e) {
@@ -1079,14 +1552,52 @@
 
     $('csv-btn').setAttribute('href', CSV_URL);
     $('recip-csv-btn').setAttribute('href', RECIPIENT_CSV_URL);
+    $('op-csv-btn').setAttribute('href', OP_CSV_URL);
     $('csv-btn').addEventListener('click', downloadCorpCsv);
     $('recip-csv-btn').addEventListener('click', downloadRecipientCsv);
+    $('op-csv-btn').addEventListener('click', downloadOpCsv);
+
+    /* ---------- 영업이익 탭 검색·필터 ---------- */
+    var opq = $('opq');
+    var opTimer = null;
+    opq.addEventListener('input', function () {
+      clearTimeout(opTimer);
+      opTimer = setTimeout(function () {
+        state.opq = opq.value;
+        renderOp();
+      }, 140);
+    });
+
+    $('op-type-chips').addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-type]');
+      if (!btn) return;
+      state.opType = btn.getAttribute('data-type');
+      Array.prototype.forEach.call(this.querySelectorAll('.chip'), function (c) {
+        c.classList.toggle('is-on', c === btn);
+      });
+      renderOp();
+    });
+
+    $('op-sort').addEventListener('change', function (e) {
+      state.opSort = e.target.value;
+      renderOp();
+    });
+
+    function delegatedOp(e) {
+      var target = e.target.closest('[data-opid]');
+      if (!target) return;
+      if (e.target.closest('a')) return;
+      openOpById(target.getAttribute('data-opid'));
+    }
+    $('optbl-body').addEventListener('click', delegatedOp);
+    $('opcard-list').addEventListener('click', delegatedOp);
   }
 
   /* ----------------------------- 시작 ----------------------------- */
-  function start(data) {
+  function start(data, op) {
     state.data = data;
     state.insts = data.institutions || [];
+    state.opData = op || null;
     state.period = periodInfo(DEFAULT_PERIOD).key;
     $('loading').hidden = true;
     $('alio-btn').setAttribute('href', 'https://www.alio.go.kr/item/itemOrganList.do?reportFormRootNo=' +
@@ -1095,6 +1606,12 @@
     renderAll();
     if (!recipientStats()) {
       $('tab-recipients').hidden = true;
+    }
+    if (!opData()) {
+      $('tab-op').hidden = true;
+      $('op-loading').hidden = true;
+      $('op-error').hidden = false;
+      $('op-error').textContent = '영업이익 데이터를 불러오지 못했습니다. (data/operating_profit_data.json)';
     }
   }
 
@@ -1105,14 +1622,20 @@
     box.textContent = '데이터를 불러오지 못했습니다. (data/social_data.json) — ' + (err && err.message ? err.message : err);
   }
 
+  function getJson(url) {
+    return fetch(url, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error(url + ' HTTP ' + r.status);
+      return r.json();
+    });
+  }
+
   function load() {
     if (!window.fetch) { fail('이 브라우저는 fetch를 지원하지 않습니다.'); return; }
-    fetch(DATA_URL, { cache: 'no-cache' })
-      .then(function (r) {
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.json();
-      })
-      .then(start)
+    var social = getJson(DATA_URL);
+    /* 영업이익 데이터가 없어도 기존 두 탭은 그대로 뜨게 한다. */
+    var op = getJson(OP_DATA_URL).catch(function () { return null; });
+    Promise.all([social, op])
+      .then(function (res) { start(res[0], res[1]); })
       .catch(fail);
   }
 

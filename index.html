@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="ALIO 공시 '24. 사회공헌 활동' 기준, 공기업(시장형·준시장형) 30개사의 2021~2025년 기부금액과 봉사활동 실적, 그리고 7,500여 개 기부처 통합 통계를 기간을 골라 비교합니다.">
+<meta name="description" content="ALIO 공시 기준, 공기업(시장형·준시장형) 30개사의 2021~2025년 영업이익·매출액과 '24. 사회공헌 활동' 기부금액·봉사활동 실적, 7,500여 개 기부처 통합 통계를 기간을 골라 비교합니다.">
 <meta name="theme-color" content="#0f172a">
 <title>공기업 사회공헌 5개년 비교 · ALIO</title>
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="styles.css?v=9">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='68' font-size='54' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'%3E%EC%82%AC%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -16,7 +16,7 @@
     <div class="hero-top">
       <p class="eyebrow">ALIO 공공기관 경영정보 공개시스템 · 24. 사회공헌 활동</p>
       <h1>공기업 사회공헌 <span>5개년 비교</span></h1>
-      <p class="lede">시장형·준시장형 공기업 <strong id="hero-count">30</strong>개사의 <strong>2021~2025</strong>년 기부금액과 봉사활동 실적, 그리고 기부내역 엑셀의 개별 기부처를 모은 <strong>통합 통계</strong>를 공시 원문 그대로 보여줍니다. 두 탭 모두에서 통계 기간을 바꿔 볼 수 있습니다.</p>
+      <p class="lede">시장형·준시장형 공기업 <strong id="hero-count">30</strong>개사의 <strong>2021~2025</strong>년 <strong>영업이익</strong>과 기부금액·봉사활동 실적, 그리고 기부내역 엑셀의 개별 기부처를 모은 <strong>통합 통계</strong>를 공시 원문 그대로 보여줍니다. 세 탭 모두에서 기간을 바꿔 볼 수 있습니다.</p>
     </div>
     <div class="hero-actions">
       <a class="btn btn-primary" id="csv-btn" href="./data/alio_social_public_corp_5yr.csv" download>
@@ -31,6 +31,7 @@
   <nav class="tabs" role="tablist" aria-label="보기 선택">
     <button class="tab is-on" id="tab-inst" data-tab="inst" type="button" role="tab" aria-selected="true" aria-controls="view-inst">기관별 현황</button>
     <button class="tab" id="tab-recipients" data-tab="recipients" type="button" role="tab" aria-selected="false" aria-controls="view-recipients">주요 기부처 통계</button>
+    <button class="tab" id="tab-op" data-tab="op" type="button" role="tab" aria-selected="false" aria-controls="view-op">영업이익 현황</button>
   </nav>
 
   <!-- ============================ 기관별 현황 ============================ -->
@@ -203,9 +204,101 @@
     <p class="field-note">※ 기부 분야는 기부처 이름의 키워드로 자동 분류한 참고값입니다. ‘기타’에는 이름만으로 분류하기 어려운 기업 사회공헌재단·법인 등이 포함됩니다. 표기 통일(모금회·지회, 적십자사·지사, 초록우산·어린이재단 등)은 원본 표기를 대표 기부처로 묶어 합산한 것입니다.</p>
   </section>
 
+  <!-- ============================ 영업이익 현황 ============================ -->
+  <section id="view-op" class="view" role="tabpanel" aria-labelledby="tab-op" hidden>
+
+    <section class="cards" aria-label="영업이익 요약">
+      <article class="stat">
+        <p class="stat-label" id="op-stat-total-label">5개년 영업이익 합계</p>
+        <p class="stat-value" id="op-stat-total">–</p>
+        <p class="stat-sub" id="op-stat-total-sub">–</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">흑자 / 적자 기업</p>
+        <p class="stat-value" id="op-stat-count">–</p>
+        <p class="stat-sub" id="op-stat-count-sub">선택 기간 영업이익 기준</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">영업이익률</p>
+        <p class="stat-value" id="op-stat-margin">–</p>
+        <p class="stat-sub" id="op-stat-margin-sub">–</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label" id="op-stat-worst-label">최대 적자 기업</p>
+        <p class="stat-value small" id="op-stat-worst">–</p>
+        <p class="stat-sub" id="op-stat-worst-sub">–</p>
+      </article>
+    </section>
+
+    <section class="panel" aria-label="연도별 영업이익 추이">
+      <div class="panel-head">
+        <h2>연도별 영업이익 추이</h2>
+        <p class="panel-sub" id="op-trend-sub">단위: 억원</p>
+      </div>
+      <div class="trend" id="op-trend"></div>
+    </section>
+
+    <section class="controls" aria-label="영업이익 검색과 필터">
+      <div class="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="opq" type="search" placeholder="기관명 또는 주무부처 검색" autocomplete="off" aria-label="영업이익 기관명 검색">
+      </div>
+      <div class="chips" id="op-type-chips" role="group" aria-label="기관 유형">
+        <button class="chip is-on" data-type="전체" type="button">전체</button>
+        <button class="chip" data-type="시장형" type="button">시장형</button>
+        <button class="chip" data-type="준시장형" type="button">준시장형</button>
+      </div>
+      <div class="period-wrap">
+        <label for="op-period" class="period-label">통계 기간</label>
+        <select id="op-period">
+          <option value="2021-2025" selected>2021~2025 (5년)</option>
+          <option value="2023-2025">2023~2025 (3년)</option>
+          <option value="2025">2025년</option>
+          <option value="2024">2024년</option>
+          <option value="2023">2023년</option>
+          <option value="2022">2022년</option>
+          <option value="2021">2021년</option>
+        </select>
+      </div>
+      <div class="sort-wrap">
+        <label for="op-sort" class="sr-only">정렬</label>
+        <select id="op-sort">
+          <option value="op-desc">영업이익 높은순</option>
+          <option value="op-asc">영업이익 낮은순</option>
+          <option value="revenue-desc">매출액 높은순</option>
+          <option value="margin-desc">영업이익률 높은순</option>
+          <option value="growth-desc">증감 큰순</option>
+          <option value="name">기관명 가나다순</option>
+        </select>
+      </div>
+      <a class="btn btn-sm" id="op-csv-btn" href="./data/alio_operating_profit_5yr.csv" download>
+        <span aria-hidden="true">⬇</span> 영업이익 CSV
+      </a>
+    </section>
+
+    <div class="meta-line">
+      <p id="op-result-count">–</p>
+      <p id="op-result-sub" class="muted">–</p>
+    </div>
+
+    <div id="optbl-wrap" class="table-wrap">
+      <table id="optbl">
+        <thead id="optbl-head"></thead>
+        <tbody id="optbl-body"></tbody>
+      </table>
+    </div>
+    <div id="opcard-list" class="card-list"></div>
+    <p id="op-empty" class="empty" hidden>조건에 맞는 기관이 없습니다.</p>
+    <p id="op-loading" class="empty">영업이익 데이터를 불러오는 중…</p>
+    <p id="op-error" class="empty error" hidden></p>
+
+    <p class="field-note" id="op-source-line">–</p>
+  </section>
+
   <footer class="foot">
     <p><strong>출처</strong> · ALIO 공공기관 경영정보 공개시스템 <a href="https://www.alio.go.kr" target="_blank" rel="noopener">alio.go.kr</a> 「24. 사회공헌 활동」 정기공시(2026년 2분기, 기준일 2025-12-31)</p>
     <p><strong>수치</strong> · 기부금액·봉사활동 횟수는 각 기관 공시 본문의 요약표 값, 건수·기부처는 첨부 엑셀(기부내역) 파싱 결과입니다. 기관이 첨부파일을 다르게 작성한 경우 파싱값이 공시 금액과 일부 다를 수 있어 차이를 표시합니다.</p>
+    <p><strong>영업이익</strong> · <a href="https://www.alio.go.kr/item/itemOrganList.do?reportFormRootNo=31301" target="_blank" rel="noopener">「34. 요약 손익계산서(또는 요약 포괄손익계산서)」</a> 정기공시(2026년 1분기, 기준일 2025-12-31)의 연도별 결산 표에서 영업이익·매출액·당기순이익을 읽어 원 단위로 환산했습니다. 연결·별도 표가 함께 있으면 연결을 쓰고, 구분 없이 한 표만 있으면 그 값을 씁니다(기관별 기준 표기). 반기·분기 열은 제외했습니다.</p>
     <p class="muted" id="generated">–</p>
   </footer>
 </div>
@@ -219,6 +312,6 @@
   </div>
 </div>
 
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
