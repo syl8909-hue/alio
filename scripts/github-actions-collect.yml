@@ -1,4 +1,4 @@
-name: ALIO 공기업 사회공헌 수집
+name: ALIO 공기업 공시 수집 (사회공헌·손익계산서)
 
 on:
   # 수동 실행 버튼
@@ -34,8 +34,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Collect ALIO 공시 (2021–2025)
+      - name: Collect ALIO 사회공헌 공시 (2021–2025)
         run: python scripts/collect_alio.py
+
+      - name: Collect ALIO 요약손익계산서 (2021–2025)
+        run: python scripts/collect_operating_profit.py
 
       - name: Show result summary
         run: |
@@ -53,16 +56,24 @@ jobs:
           print("기부처", r.get("recipientCount"), "곳 / 귀속", format(r.get("attributedAmount") or 0, ","), "원")
           for i, x in enumerate((r.get("recipients") or [])[:5], 1):
               print(" ", i, x["name"], format(x["amount"], ","), "원")
+
+          op = json.load(open("data/operating_profit_data.json", encoding="utf-8"))
+          print("영업이익:", op["summary"]["slotsWithData"], "/ 150건 확보")
+          for y in op["years"]:
+              p = op["summary"]["perYear"][str(y)]
+              print(y, "영업이익 합계", format(p["operatingProfitTotal"] or 0, ","),
+                    "원 / 흑자", p["surplusCount"], "적자", p["deficitCount"])
           PY
 
       - name: Commit data changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/social_data.json data/alio_social_public_corp_5yr.csv data/alio_recipients_5yr.csv
+          git add data/social_data.json data/alio_social_public_corp_5yr.csv data/alio_recipients_5yr.csv \
+                  data/operating_profit_data.json data/alio_operating_profit_5yr.csv
           if git diff --staged --quiet; then
             echo "변경된 데이터가 없습니다."
           else
-            git commit -m "chore: ALIO 사회공헌 데이터 갱신 ($(date -u +'%Y-%m-%d'))"
+            git commit -m "chore: ALIO 공시 데이터 갱신 ($(date -u +'%Y-%m-%d'))"
             git push
           fi
