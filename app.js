@@ -1163,8 +1163,8 @@
     var fc = first.surplusCount === undefined ? '–' : first.surplusCount + '개사 흑자 / ' + first.deficitCount + '개사 적자';
     var lc = last.surplusCount === undefined ? '–' : last.surplusCount + '개사 흑자 / ' + last.deficitCount + '개사 적자';
     $('op-trend-sub').textContent = ys.length > 1
-      ? '단위: 원 · ' + ys[0] + '년 ' + fc + ' → ' + ys[ys.length - 1] + '년 ' + lc
-      : '단위: 원 · ' + ys[0] + '년 ' + fc;
+      ? '값: 조·억 단위 · ' + ys[0] + '년 ' + fc + ' → ' + ys[ys.length - 1] + '년 ' + lc
+      : '값: 조·억 단위 · ' + ys[0] + '년 ' + fc;
   }
 
   function opHeadHtml() {
@@ -1300,7 +1300,7 @@
       var rev = opRevenue(inst, y);
       var m = (v !== null && rev) ? v / rev * 100 : null;
       html += '<div class="s-cell"><div class="y">' + y + '년</div>' +
-        '<div class="a' + (v !== null && v < 0 ? ' neg' : '') + '">' + (v === null ? '–' : num(v) + '원') + '</div>' +
+        '<div class="a' + (v !== null && v < 0 ? ' neg' : '') + '">' + (v === null ? '–' : opShort(v) + '원') + '</div>' +
         '<div class="v">' + (m === null ? '영업이익률 –' : '영업이익률 ' + m.toFixed(1) + '%') + '</div></div>';
     });
     html += '</div>';

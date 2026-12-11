@@ -508,7 +508,7 @@ td.left { text-align: left; }
 .s-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)); gap: 8px; margin-bottom: 16px; }
 .s-cell { background: var(--bg-sunk); border-radius: var(--radius-sm); padding: 10px; }
 .s-cell .y { font-size: 11.5px; font-weight: 700; color: var(--text-3); }
-.s-cell .a { font-size: 14.5px; font-weight: 800; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.s-cell .a { font-size: 14.5px; font-weight: 800; font-variant-numeric: tabular-nums; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .s-cell .v { font-size: 11.5px; color: var(--text-2); }
 
 .s-section { margin-top: 16px; }
